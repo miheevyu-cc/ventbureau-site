@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Осушение воздуха в бассейне — Вентбюро</title>
+<meta name="description" content="Подбираем схему осушения и оборудование, исходя из площади зеркала воды, температур воды/воздуха и режима посещения. Сравнение установок с рекуперацией, тепловым насосом, канальных и настенных осушителей.">
+<link rel="canonical" href="https://ventbureau.ru/solutions/pools/">
+<style>
+:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
+.skip:focus{left:12px;top:12px}
+a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+.head{height:72px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7vw}
+.head a{text-decoration:none}
+.brand{font-size:15px;letter-spacing:.14em;font-weight:600}
+.brand small{display:block;font-size:8px;font-weight:400;letter-spacing:.18em;color:#b8bb9c;margin-top:4px;text-transform:uppercase}
+.back{font-size:10px;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid #777;padding-bottom:4px}
+.hero{background:var(--ink);color:#f3f0e6;padding:65px 9vw 80px;display:grid;grid-template-columns:1fr .9fr;gap:7vw;align-items:center}
+.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
+.k a{text-decoration:none;border-bottom:1px solid #6f7262}
+.hero h1{font:400 clamp(44px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:20px 0}
+.hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:580px}
+.hero img{width:100%;height:420px;object-fit:cover;border-radius:4px;display:block}
+.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:15px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn--dark{background:var(--ink);color:#f3f0e6}
+.wrap{width:min(1080px,84vw);margin:auto}
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.section h2{font:400 clamp(32px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
+.section h3{font:400 24px Georgia,'Times New Roman',serif;margin:28px 0 10px}
+.section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
+.section ul{color:#56594f;font-size:15px;line-height:1.8;padding-left:18px;margin:0}
+.section li+li{margin-top:6px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}
+.note{font-size:13px!important}
+figure{margin:0}
+figure img{width:100%;height:auto;display:block;background:#fff;border-radius:4px}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
+.scroll{overflow-x:auto;margin-top:28px}
+table{width:100%;border-collapse:collapse;background:#fbfaf6;min-width:560px}
+th{text-align:left;padding:12px 14px;border-bottom:2px solid var(--ink);background:var(--stone);font-size:13px;font-weight:600;vertical-align:bottom}
+td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px;line-height:1.6;color:#3d4038}
+td ul{font-size:14px!important}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}
+.card{background:var(--stone);padding:20px}
+.card h3{margin:0 0 10px!important;font-size:22px!important}
+.card p{font-size:13px!important;margin:0}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-size:16px}
+.faq details p{margin:12px 0 0}
+.contacts{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px!important;font-size:14px!important}
+.contacts a{border-bottom:1px solid #8c8e80;text-decoration:none;padding-bottom:4px;color:var(--ink)}
+.cta{background:var(--sand);padding:70px 0}
+.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.cta h2{font:400 clamp(34px,4.6vw,58px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0 0 14px}
+.cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:500px;margin:0}
+.btns{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
+.link{font-size:10px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid #8c8e80;padding-bottom:6px;margin-top:15px}
+.foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
+.foot a{text-decoration:none}
+@media(max-width:760px){
+.head{padding:0 6vw}
+.hero{grid-template-columns:1fr;padding:50px 7vw 60px;gap:30px}
+.hero img{height:260px}
+.wrap{width:86vw}
+.section{padding:56px 0}
+.split{grid-template-columns:1fr;gap:24px}
+.cards{grid-template-columns:1fr}
+.cta-inner{display:block}
+.cta .btns{margin-top:22px}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="head">
+  <a class="brand" href="/">VENTBUREAU<small>Решения</small></a>
+  <a class="back" href="/solutions/">← Все решения</a>
+</header>
+<main id="main">
+
+<section class="hero">
+  <div>
+    <nav class="k" aria-label="Навигационная цепочка"><a href="/solutions/">Решения</a> / <span aria-current="page">Бассейны и осушение</span></nav>
+    <h1>Осушение воздуха в бассейне</h1>
+    <p>Подбираем схему осушения и оборудование, исходя из площади зеркала воды, температур воды/воздуха и режима посещения.</p>
+    <a class="btn" href="https://ventbureau.ru/kontakty/#zayavka">Получить расчёт осушения ↗</a>
+  </div>
+  <img src="/assets/pool-dehumidification.jpg" alt="Помещение с бассейном">
+</section>
+
+<div class="wrap">
+
+<section class="section split">
+  <div>
+    <p class="k">Признаки</p>
+    <h2>Когда нужно осушение</h2>
+    <p>Осушение нужно сразу, если бассейн находится в помещении. Если же оборудование подобрано неверно или вышло из строя, влажность проявляет себя в следующих признаках:</p>
+  </div>
+  <ul>
+    <li>Конденсат на окнах и холодных поверхностях</li>
+    <li>Пятна, потемнение и плесень в углах и на потолке</li>
+    <li>Сырость и запах хлора в соседних помещениях</li>
+    <li>Тяжёлый воздух, неприятный пловцам и зрителям</li>
+    <li>Высокие расходы на подогрев воды и воздуха</li>
+    <li>Разбухшие от влаги деревянные двери и мебель</li>
+  </ul>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Нормы</p>
+    <h2>Что говорит VDI 2089</h2>
+    <p>VDI 2089 Blatt 1 (стандарт, определяющий методику расчета вентиляции, кондиционирования и влагоудаления (испарения воды) для плавательных бассейнов). Ниже ключевые положения по обзорам редакций 2010 и 2023 годов.</p>
+  </div>
+  <ul>
+    <li>Температура воды обычно 28-32 °C, воздуха 30-34 °C. Для экономии энергии рекомендуют не выше 34 °C.</li>
+    <li>Воздух держат на 2-3 K выше температуры воды: это снижает испарение и повышает комфорт пловцов.</li>
+    <li>В редакции 2010 года предел влажности составлял 14,3 г влаги на 1 кг воздуха (около 64% при таких условиях). Выше этого воздух воспринимается как духота.</li>
+    <li>Редакция 2023 года переводит расчёт испарения на коэффициент водообмена, а не на старый коэффициент испарения. Различие определяет глубина воды, а не тип бассейна. Допускается кратковременный подъём влажности до 17 г/кг при подходящих условиях, а минимальный наружный воздух снижен с 30% до 15% расчётного значения.</li>
+  </ul>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Схема 1</p>
+    <h2>Осушение наружным воздухом с рекуперацией</h2>
+    <p>Вытяжной воздух из помещения проходит перекрёстноточный рекуператор и уходит наружу. Наружный воздух проходит тот же рекуператор, при необходимости догревается и подаётся в помещение. Влага уходит с вытяжкой, а тепло возвращается в приточный воздух. Теплового насоса в установке нет.</p>
+    <ul>
+      <li>Осушает сухим наружным воздухом: эффективен, когда снаружи холодно и сухо.</li>
+      <li>Доля наружного воздуха от минимальной по гигиене до 100%, фрикулинг доступен.</li>
+      <li>Проще с технологической точки зрения, но на подогрев холодного воздуха уходит больше энергии.</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="/assets/pools/scheme-xd-modes.jpg" alt="Оригинальные схемы режимов установки с осушением наружным воздухом" width="850" height="850" loading="lazy">
+    <figcaption>Схемы режимов: 1 - зимний дневной, 2 - летний дневной, 3 - летнее охлаждение наружным воздухом, 4 - ночная рециркуляция.</figcaption>
+  </figure>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Схема 2</p>
+    <h2>Тепловой насос с рециркуляцией</h2>
+    <p>Большая часть воздуха из помещения циркулирует по контуру. Часть воздуха проходит рекуператор, затем испаритель теплового насоса: влага конденсируется и уходит в слив. Конденсатор нагревает воздух обратно, и он возвращается в помещение. Часть вытяжного воздуха выбрасывается наружу. Наружный воздух добавляется только для гигиенических целей и благодаря автоматической заслонке.</p>
+    <ul>
+      <li>Осушение не зависит от наружной погоды: тепловой насос работает круглый год.</li>
+      <li>Тепло конденсации возвращается в помещение; опционально водяной конденсатор греет воду бассейна.</li>
+      <li>Выше стоимость оборудования, но меньше расход энергии на подогрев наружного воздуха.</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="/assets/pools/scheme-hp-modes.jpg" alt="Оригинальные схемы режимов установки с тепловым насосом и рециркуляцией" width="850" height="850" loading="lazy">
+    <figcaption>Схемы режимов: 1 - зимний дневной, 2 - летний дневной, 3 - летнее охлаждение наружным воздухом, 4 - ночное осушение.</figcaption>
+  </figure>
+</section>
+
+<section class="section">
+  <p class="k">Сравнение</p>
+  <h2>Осушение наружным воздухом или с применением теплового насоса</h2>
+  <p>Оба варианта работают с перекрёстноточным рекуператором. Разница в источнике осушения: в первом случае влажный воздух меняется на сухой наружный, во втором осушение делает тепловой насос.</p>
+  <h3>Какую схему выбрать по сезону и климату</h3>
+  <ul>
+    <li><strong>Мягкий климат с сухой прохладной погодой:</strong> осушение наружным воздухом экономично в межсезонье и зимой. Летом влажный наружный воздух ограничивает осушение, поэтому нужен тепловой насос или охлаждение.</li>
+    <li><strong>Умеренный климат с холодной зимой:</strong> тепловой насос работает весь год. Осушение наружным воздухом подходит, если летом предусмотрено охлаждение и рециркуляция.</li>
+    <li><strong>Холодный климат (Урал, Сибирь, Север):</strong> предпочтителен тепловой насос. По данным производителя, он оптимален для регионов с низкими наружными температурами, а осушение наружным воздухом потребует много энергии на подогрев.</li>
+  </ul>
+  <p class="note">Это ориентиры для первого выбора. Окончательный вариант считаем по данным вашего района и режиму посещения.</p>
+  <div class="scroll" role="region" aria-label="Сравнение схем осушения" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Параметр</th><th scope="col">Осушение наружным воздухом с рекуперацией</th><th scope="col">Тепловой насос с рециркуляцией</th></tr></thead>
+      <tbody>
+        <tr><td>Принцип осушения</td><td>Влажный воздух из помещения меняется на сухой наружный через рекуператор</td><td>Испаритель теплового насоса конденсирует влагу из воздуха помещения</td></tr>
+        <tr><td>Доля наружного воздуха</td><td>От минимальной по гигиене до 100%</td><td>По гигиене, добавляется автоматической заслонкой</td></tr>
+        <tr><td>Осушение в холодную сухую погоду</td><td>Высокое: наружный воздух сухой</td><td>Не зависит от наружной погоды</td></tr>
+        <tr><td>Осушение в тёплую влажную погоду</td><td>Слабое: наружный воздух влажный</td><td>Сохраняется за счёт теплового насоса</td></tr>
+        <tr><td>Энергия</td><td>Больше тепла на подогрев холодного наружного воздуха</td><td>Тепловой насос возвращает энергию, но расходует электричество на компрессор</td></tr>
+        <tr><td>Дополнительные возможности</td><td>Фрикулинг: охлаждение наружным воздухом</td><td>Водяной конденсатор для нагрева воды бассейна (опция)</td></tr>
+        <tr><td>При 5 °C снаружи и 30% наружного воздуха, типоразмеры 1 / 2 / 3</td><td>3,5 / 6 / 10 кг/ч</td><td>5 / 9 / 15 кг/ч</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="note">Условия: помещение 30 °C и 54% относительной влажности, наружный воздух 5 °C и 85%.</p>
+</section>
+
+<section class="section">
+  <p class="k">Большое остекление</p>
+  <h2>Вентиляционная установка с охлаждением</h2>
+  <p>Установки с тепловым насосом выпускают и с контуром охлаждения. Базовая версия подходит для частных бассейнов, отелей и SPA-зон: площадь зеркала до 110 м², расход воздуха от 1 500 до 5 200 м³/ч по каталогу.</p>
+  <p>Охлаждение нужно при большом остеклении. Через стекло поступает солнечное тепло, а холодные поверхности дают конденсат. Поэтому в версии с охлаждением летом работает реверсивный холодильный контур: установка подаёт 100% наружного воздуха, охлаждает и осушает его, а тепло выводит через дополнительный конденсатор в вытяжке.</p>
+  <p class="note">Охлаждение есть не у всех установок.</p>
+  <div class="scroll" role="region" aria-label="Базовая версия и версия с охлаждением" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Параметр</th><th scope="col">Базовая версия</th><th scope="col">Версия с охлаждением</th></tr></thead>
+      <tbody>
+        <tr><td>Расход воздуха по каталогу</td><td>1 500-5 200 м³/ч</td><td>1 500-5 200 м³/ч</td></tr>
+        <tr><td>Площадь бассейна по каталогу</td><td>до 110 м²</td><td>до 110 м²</td></tr>
+        <tr><td>Применение</td><td>Частные бассейны, отели, SPA-зоны</td><td>Частные бассейны, отели, SPA-зоны с большим остеклением</td></tr>
+        <tr><td>Осушение</td><td>Тепловой насос и рекуперация</td><td>Тепловой насос и рекуперация</td></tr>
+        <tr><td>Охлаждение</td><td>Не предусмотрено</td><td>Реверсивный холодильный контур: летом работа со 100% наружного воздуха</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Схема 3</p>
+    <h2>Канальный конденсационный осушитель</h2>
+    <p>Для небольших бассейнов с ограниченной нагрузкой установка может быть размещена в соседнем помещении или техэтаже. Тепловой насос охлаждает испаритель ниже точки росы, влага конденсируется, а воздух нагревается на конденсаторе и возвращается в помещение. Вместе с этим можно подмешивать до 30% наружного воздуха.</p>
+    <ul>
+      <li>Производительность при расходе 7 300 м³/ч: 20 л/ч при 28 °C и 60% (по каталогу).</li>
+      <li>Рабочий диапазон: температура 22-36 °C, влажность 50-80%.</li>
+      <li>Нужна вытяжка, иначе в помещении создаётся избыточное давление. Водяной конденсатор опционально греет воду или горячее водоснабжение.</li>
+    </ul>
+  </div>
+  <figure>
+    <img src="/assets/pools/scheme-channel-original.jpg" alt="Оригинальная схема канального конденсационного осушителя" width="850" height="850" loading="lazy">
+    <figcaption>Схема устройства: режим работы с нагревом, осушением тепловым насосом и подмешиванием наружного воздуха.</figcaption>
+  </figure>
+</section>
+
+<section class="section">
+  <div class="split">
+    <div>
+      <p class="k">Настенный вариант</p>
+      <h2>Настенные конденсационные осушители</h2>
+      <p>Настенный осушитель забирает влажный воздух, охлаждает его ниже точки росы, собирает конденсат в поддоне и возвращает сухой, подогретый воздух. Монтаж на стену или через стену, без воздуховодов.</p>
+      <ul>
+        <li>Малый типоразмер: 34 л/сут при 28 °C и 60%.</li>
+        <li>Средний типоразмер: 53 л/сут при 30 °C и 60%, 30 л/сут при 20 °C и 60%. Расход воздуха 680 м³/ч, шум 47 дБ(А) на расстоянии 1 м.</li>
+        <li>Большой типоразмер: 74 л/сут при 30 °C и 60%.</li>
+        <li>Рабочий диапазон 10-36 °C и 40-95% относительной влажности.</li>
+      </ul>
+    </div>
+    <figure>
+      <img src="/assets/pools/scheme-wall-original.jpg" alt="Оригинальная схема устройства настенного конденсационного осушителя" width="1000" height="1000" loading="lazy">
+      <figcaption>Оригинальная схема устройства: вентилятор, испаритель, конденсатор и слив конденсата.</figcaption>
+    </figure>
+  </div>
+  <div class="scroll" role="region" aria-label="Плюсы и минусы настенных осушителей" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Плюсы</th><th scope="col">Минусы</th></tr></thead>
+      <tbody><tr>
+        <td><ul>
+          <li>Монтаж на стену или через стену: без воздуховодов</li>
+          <li>Меньше строительных работ, чем у канальной установки</li>
+          <li>Работает автономно: осушение не зависит от приточной системы</li>
+          <li>Тепло конденсации возвращается в помещение</li>
+          <li>Для средних бассейнов ставят несколько блоков</li>
+        </ul></td>
+        <td><ul>
+          <li>Не подаёт свежий воздух: гигиену нужно обеспечить отдельной вентиляцией</li>
+          <li>Производительность одного блока ограничена: на большое зеркало нужно несколько блоков</li>
+          <li>Падает при низкой температуре воздуха: у среднего типоразмера при 20 °C около 56% от значения при 30 °C</li>
+          <li>Высокий уровень шума</li>
+          <li>Нужен слив конденсата с уклоном и доступ для сервиса</li>
+        </ul></td>
+      </tr></tbody>
+    </table>
+  </div>
+</section>
+
+<section class="section">
+  <p class="k">Итог</p>
+  <h2>Что выбрать</h2>
+  <p>Сравниваем варианты по четырём вопросам: климат, наличие свежего воздуха, нужен ли нагрев воды и есть ли большое остекление. Короткая выжимка по рассмотренным вариантам:</p>
+  <div class="scroll" role="region" aria-label="Что выбрать" tabindex="0">
+    <table>
+      <thead><tr><th scope="col">Вариант</th><th scope="col">Когда подходит</th><th scope="col">Что учесть</th></tr></thead>
+      <tbody>
+        <tr><td>Осушение наружным воздухом с рекуперацией</td><td>Мягкий климат, сухая прохладная погода, нужен свежий воздух до 100%</td><td>В тёплую влажную погоду может не справляться с осушением; зимой больше энергии на подогрев</td></tr>
+        <tr><td>Тепловой насос с рециркуляцией</td><td>Холодный климат, работа круглый год, нужен нагрев воды бассейна</td><td>Выше стоимость оборудования; свежий воздух по гигиене минимальный</td></tr>
+        <tr><td>Вентиляционная установка с охлаждением</td><td>Частный бассейн до 110 м², большие окна, хочется сделать посвежее</td><td>Охлаждение закладываем в проект; проверяем комплектацию</td></tr>
+        <tr><td>Канальный конденсационный осушитель</td><td>Небольшой бассейн с ограниченной нагрузкой, нужно техническое пространство для размещения</td><td>Можно добавить приточный воздух от вентустановки</td></tr>
+        <tr><td>Настенный конденсационный осушитель</td><td>Небольшой и средний бассейн, нет возможности вести воздуховоды</td><td>Без свежего воздуха; для большого зеркала нужно несколько блоков</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Если нужен всесезонный вариант со сменой воздуха и важен комфорт, то вентиляционные установки с рекуперацией и тепловым насосом. Если нужно простое решение без воздуховодов, рассматриваем настенный вариант. Если помещение с большим остеклением летом перегревается, добавляем охлаждение. Поможем грамотно подбирать оборудование под вашу задачу, вставим в проект или сделаем проект полностью на всю систему.</p>
+</section>
+
+<section class="section">
+  <p class="k">Режим</p>
+  <h2>Режим работы: ориентиры из инструкций</h2>
+  <p>Значения зависят от типа бассейна, нагрузки и требований объекта. Ниже ориентиры, которые приводят производители в инструкциях.</p>
+  <div class="cards">
+    <div class="card"><h3>Работа с посетителями</h3><p>Вода 28-30 °C, воздух 29-30 °C, относительная влажность около 60%.</p></div>
+    <div class="card"><h3>Нерабочий режим</h3><p>Вода около 10 °C, воздух 12-15 °C, влажность 60-65%. Так снижается испарение, когда бассейн не используют.</p></div>
+    <div class="card"><h3>Покрытие бассейна</h3><p>Плавающее покрытие заметно снижает испарение, особенно ночью. Это простая мера, которая уменьшает нагрузку на осушение.</p></div>
+  </div>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Исходные данные</p>
+    <h2>Что нужно от вас</h2>
+    <p>Чем полнее данные, тем точнее схема. Для первой оценки достаточно пяти пунктов.</p>
+  </div>
+  <ul>
+    <li>Площадь зеркала воды и глубина бассейна</li>
+    <li>Нужная температура воды и воздуха, нужная влажность</li>
+    <li>Объём помещения, высота потолка, материалы отделки</li>
+    <li>Остекление: площадь и ориентация по сторонам света</li>
+    <li>Режим посещения, часы работы, есть ли крышка</li>
+  </ul>
+</section>
+
+<section class="section" id="raschet">
+  <p class="k">Расчёт</p>
+  <h2>Получить расчёт осушения</h2>
+  <p>Укажите площадь зеркала и тип помещения. Ответим с предварительной схемой и ориентировочным подбором. Для точного расчёта понадобятся проект или данные по помещению.</p>
+  <p>Заявка принимается на странице контактов действующего сайта Вентбюро; данные по бассейну также можно прислать на почту.</p>
+  <a class="btn btn--dark" href="https://ventbureau.ru/kontakty/#zayavka">Перейти к заявке ↗</a>
+  <p class="contacts"><a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a><a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a></p>
+</section>
+
+<section class="section">
+  <p class="k">Как работаем</p>
+  <h2>От данных до схемы</h2>
+  <p>Проверяем исходные данные и условия. Предлагаем варианты с расчётом и сравнением по расходам энергии и оборудованию. Согласовываем выбор и переходим к проекту.</p>
+  <p class="note">Предварительно можно посчитать испарение в <a href="https://calc.ventbureau.ru/pool.html">калькуляторе испарения влаги в бассейне</a>.</p>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Вопросы</p>
+    <h2>Про осушение бассейна</h2>
+  </div>
+  <div class="faq">
+    <details><summary>Можно ли обойтись вытяжкой?</summary><p>Иногда да, при небольшом бассейне и хорошо работающей вентиляции. Посчитаем по вашим данным и покажем, хватит ли вентиляции.</p></details>
+    <details><summary>Чем осушение наружным воздухом отличается от теплового насоса?</summary><p>Первое использует сухой наружный воздух, второе работает на тепловом насосе. Выбор зависит от климата, сезона и режима бассейна.</p></details>
+    <details><summary>Нужен ли свежий воздух, если есть осушитель?</summary><p>Настенный конденсационный осушитель свежий воздух не подаёт, поэтому гигиену обеспечивает отдельная вентиляция. Канальный осушитель может подмешивать до 30% наружного воздуха.</p></details>
+    <details><summary>Что делать с конденсатом?</summary><p>Конденсат собирается в поддоне и уходит в слив. Линию дренажа и уклон проектируем заранее.</p></details>
+    <details><summary>Нужно ли укрывать бассейн?</summary><p>Покрытие заметно снижает испарение, особенно ночью. Это одна из самых простых мер, которая уменьшает нагрузку на осушение.</p></details>
+  </div>
+</section>
+
+</div>
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Пришлите данные по бассейну</h2>
+      <p>Вернёмся с расчётом и несколькими реализуемыми схемами, а не с каталогом.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn--dark" href="https://ventbureau.ru/kontakty/#zayavka">Получить расчёт осушения ↗</a>
+      <a class="link" href="/solutions/">Все решения</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <span>VENTBUREAU · © 2026 Вентбюро</span>
+  <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
+  <a href="https://ventbureau.ru/privacy.html">Политика обработки персональных данных ↗</a>
+</footer>
+</body>
+</html>
