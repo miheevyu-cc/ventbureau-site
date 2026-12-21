@@ -16,25 +16,39 @@ CALCS = [  # порядок как на ventbureau.ru/proektirovanie/
     'https://calc.ventbureau.ru/ventilation.html',
     'https://calc.ventbureau.ru/service_pressure.html',
 ]
-STRICT_IMG = ['proektirovanie/index.html']  # страницы, где у каждого <img> обязательны alt, width, height
+# страницы, где у каждого <img> обязательны alt, width, height; gen-* помещаются в <figure>
+STRICT_IMG = ['proektirovanie/index.html', 'o-buro/index.html']
 
 class Page(HTMLParser):
     def __init__(self):
-        super().__init__(); self.anchors, self.imgs, self._a = [], [], None
+        super().__init__()
+        self.anchors, self.imgs, self.figures = [], [], []
+        self._a = None; self._fig = None; self._cap = False
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
         if tag == 'a': self._a = [a.get('href', ''), '', self.getpos()[0]]
-        elif tag == 'img': self.imgs.append((a, self.getpos()[0]))
+        elif tag == 'img':
+            self.imgs.append((a, self.getpos()[0], self._fig is not None))
+            if self._fig is not None: self._fig['imgs'].append(a.get('src', ''))
+        elif tag == 'figure': self._fig = {'imgs': [], 'cap': ''}
+        elif tag == 'figcaption': self._cap = True
     def handle_endtag(self, tag):
         if tag == 'a' and self._a:
             self.anchors.append((self._a[0], ' '.join(self._a[1].split()), self._a[2])); self._a = None
+        elif tag == 'figcaption': self._cap = False
+        elif tag == 'figure' and self._fig is not None:
+            self.figures.append(self._fig); self._fig = None
     def handle_data(self, d):
         if self._a: self._a[1] += d
+        if self._cap and self._fig is not None: self._fig['cap'] += d
 
 def load(rel):
     f = ROOT / rel
     if not f.is_file(): return None
     p = Page(); p.feed(f.read_text(encoding='utf-8-sig')); return p
+
+def is_gen(src):
+    return pathlib.PurePosixPath(src or '').name.startswith('gen-')
 
 def main():
     errors, ok = [], []
@@ -50,11 +64,15 @@ def main():
         else: errors.append(f'proektirovanie: «Все калькуляторы →» найдено {allc}')
     for rel in STRICT_IMG:
         p = load(rel)
-        if p is None: continue
-        for a, ln in p.imgs:
+        if p is None:
+            errors.append(f'{rel} не найден'); continue
+        for a, ln, in_fig in p.imgs:
             miss = [k for k in ('alt', 'width', 'height') if not (a.get(k) or '').strip()]
             if miss: errors.append(f'{rel}:{ln}: <img src="{a.get("src")}"> без {", ".join(miss)}')
-        ok.append(f'{rel}: изображений проверено {len(p.imgs)}')
+            if is_gen(a.get('src')) and not in_fig:
+                errors.append(f'{rel}:{ln}: {a.get("src")} — сгенерированное изображение вне <figure>')
+        gen = sum(1 for a, _, _ in p.imgs if is_gen(a.get('src')))
+        ok.append(f'{rel}: изображений проверено {len(p.imgs)}, из них сгенерированных {gen}')
     for s in ok: print('OK  ', s)
     for e in errors: print('ОШИБКА', e)
     print(f'\nошибок: {len(errors)}')
