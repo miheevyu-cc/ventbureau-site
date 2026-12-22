@@ -95,6 +95,42 @@ def main():
     if (ROOT / 'dizaineram/index.html').is_file():
         if any(e.startswith('dizaineram/index.html:') for e in errors): pass
         else: ok.append('dizaineram: нет формы, загрузки файла и /api/request.php')
+    # /kontakty/: контакты, карта и отсутствие формы сверяются с согласованным источником.
+    import re
+    MAP_SRC = 'https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D1%83%D0%BB.%20%D0%AE%D1%80%D0%B8%D1%8F%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%2C%2011&z=16'
+    kp = ROOT / 'kontakty' / 'index.html'
+    if not kp.is_file():
+        errors.append('kontakty/index.html не найден')
+    else:
+        kr = kp.read_text(encoding='utf-8-sig')
+        for need in ('src="' + MAP_SRC + '"', 'href="tel:+79114770784"',
+                     'href="mailto:info@ventbureau.ru"', 'href="https://vk.com/ventbureau"',
+                     '236000, г. Калининград, ул. Ю. Гагарина, д. 11',
+                     'href="https://ventbureau.ru/kontakty/#zayavka"'):
+            if need not in kr:
+                errors.append(f'kontakty: не найдено {need[:70]}')
+        if '<form' in kr.casefold():
+            errors.append('kontakty: тег <form> запрещён')
+        if 'type="file"' in kr.casefold() or "type='file'" in kr.casefold():
+            errors.append('kontakty: загрузка файла запрещена')
+        if '/api/request.php' in kr.casefold():
+            errors.append('kontakty: обработчик /api/request.php запрещён')
+        if 'hello@' in kr:
+            errors.append('kontakty: hello@ допустим только в политике')
+        if kr.count('href="mailto:info@ventbureau.ru"') < 2:
+            errors.append('kontakty: ожидаются ссылка info@ в контактах и в подвале')
+        ok.append('kontakty: карта, телефон, info@, VK, адрес, заявка и отсутствие формы проверены')
+
+    # Во всех HTML исключить утечки Cloudflare-обвязки из скопированных страниц.
+    for page in sorted(ROOT.rglob('*.html')):
+        if {'.git', 'tools'} & set(page.relative_to(ROOT).parts):
+            continue
+        raw = page.read_text(encoding='utf-8-sig')
+        for bad in ('/cdn-cgi/', 'email-protection', 'data-cfemail', '__cf_email__',
+                    'cloudflareinsights.com', 'email-decode.min.js', '__CF$cv'):
+            if bad.casefold() in raw.casefold():
+                errors.append(f'{page.relative_to(ROOT).as_posix()}: след Cloudflare «{bad}»')
+    ok.append('все HTML проверены на следы Cloudflare')
     for s in ok: print('OK  ', s)
     for e in errors: print('ОШИБКА', e)
     print(f'\nошибок: {len(errors)}')
