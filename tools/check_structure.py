@@ -16,8 +16,9 @@ CALCS = [  # порядок как на ventbureau.ru/proektirovanie/
     'https://calc.ventbureau.ru/ventilation.html',
     'https://calc.ventbureau.ru/service_pressure.html',
 ]
-# страницы, где у каждого <img> обязательны alt, width, height; gen-* помещаются в <figure>
-STRICT_IMG = ['proektirovanie/index.html', 'o-buro/index.html']
+# Страницы, где у каждого <img> обязательны alt, width и height.
+STRICT_IMG = ['proektirovanie/index.html', 'o-buro/index.html', 'dizaineram/index.html']
+BANNED_WORD = 'Иллюстрация'
 
 class Page(HTMLParser):
     def __init__(self):
@@ -70,9 +71,30 @@ def main():
             miss = [k for k in ('alt', 'width', 'height') if not (a.get(k) or '').strip()]
             if miss: errors.append(f'{rel}:{ln}: <img src="{a.get("src")}"> без {", ".join(miss)}')
             if is_gen(a.get('src')) and not in_fig:
-                errors.append(f'{rel}:{ln}: {a.get("src")} — сгенерированное изображение вне <figure>')
-        gen = sum(1 for a, _, _ in p.imgs if is_gen(a.get('src')))
+                errors.append(f'{rel}:{ln}: {a.get("src")} — сгенерированное изображение вне <figure> с подписью')
+        gen = 0
+        for fig in p.figures:
+            for src in fig['imgs']:
+                if is_gen(src):
+                    gen += 1
         ok.append(f'{rel}: изображений проверено {len(p.imgs)}, из них сгенерированных {gen}')
+    # Во всех HTML запрещено слово «Иллюстрация»; формы проверяются только на новой странице дизайнеров.
+    for page in sorted(ROOT.rglob('*.html')):
+        rel = page.relative_to(ROOT).as_posix()
+        if {'.git', 'tools'} & set(page.relative_to(ROOT).parts): continue
+        raw = page.read_text(encoding='utf-8-sig')
+        if BANNED_WORD.casefold() in raw.casefold():
+            errors.append(f'{rel}: запрещено слово «{BANNED_WORD}»')
+        if rel == 'dizaineram/index.html':
+            import re
+            for pat, msg in ((r'<form\b', 'тег form'), (r'<input\b[^>]*\btype\s*=\s*["\']?file', 'загрузка файла'), (r'/api/request\.php', 'обработчик /api/request.php')):
+                for m in re.finditer(pat, raw, re.I):
+                    errors.append(f'{rel}:{raw.count(chr(10), 0, m.start()) + 1}: запрещено — {msg}')
+    if any('запрещено слово' in e for e in errors): pass
+    else: ok.append('во всех HTML нет запрещённого слова «Иллюстрация»')
+    if (ROOT / 'dizaineram/index.html').is_file():
+        if any(e.startswith('dizaineram/index.html:') for e in errors): pass
+        else: ok.append('dizaineram: нет формы, загрузки файла и /api/request.php')
     for s in ok: print('OK  ', s)
     for e in errors: print('ОШИБКА', e)
     print(f'\nошибок: {len(errors)}')
