@@ -7,14 +7,14 @@
 <meta name="description" content="ОВКВ и ВК-проекты для квартир, домов и коммерческих объектов. Расчёт воздухообмена, трассы, доступы, спецификация. Срок 7-14 дней.">
 <link rel="canonical" href="https://ventbureau.ru/proektirovanie/">
 <style>
-:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+:root{--bg:var(--vb-paper);--ink:var(--vb-ink);--muted:var(--vb-muted);--olive:var(--vb-olive);--stone:var(--vb-stone);--sand:var(--vb-sand);--line:var(--vb-line)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--vb-font-ui)}
 a{color:inherit}
 .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
 .skip:focus{left:12px;top:12px}
-a:focus-visible,summary:focus-visible,.ribbon:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+a:focus-visible,summary:focus-visible,.ribbon:focus-visible{outline:var(--vb-focus-width) solid var(--vb-focus-color);outline-offset:var(--vb-focus-offset)}
 .head{min-height:72px;background:var(--ink);color:#f3f0e6;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 7vw}
 .head a{text-decoration:none}
 .brand{font-size:15px;letter-spacing:.14em;font-weight:600}
@@ -29,16 +29,16 @@ a:focus-visible,summary:focus-visible,.ribbon:focus-visible{outline:2px solid #8
 .hero{background:var(--ink);color:#f3f0e6;padding:60px 9vw 76px}
 .crumbs{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
 .crumbs a{text-decoration:none;border-bottom:1px solid #6f7262}
-.eyebrow{display:block;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#d1d4b5}
-.hero h1{font:400 clamp(42px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:16px 0 20px;max-width:16ch}
+.eyebrow{display:block;margin-top:26px;font-size:var(--vb-label-font-size);text-transform:var(--vb-label-transform);letter-spacing:var(--vb-label-letter-spacing);color:#d1d4b5}
+.hero h1{font:400 clamp(42px,6vw,82px)/.98 var(--vb-font-display);letter-spacing:-.05em;margin:16px 0 20px;max-width:16ch}
 .hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:640px;margin:0}
-.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn{display:inline-flex;gap:var(--vb-button-gap);background:var(--vb-button-background);color:var(--vb-button-foreground);padding:var(--vb-button-padding);margin-top:26px;font-size:var(--vb-button-font-size);text-transform:uppercase;letter-spacing:var(--vb-button-letter-spacing);text-decoration:none}
 .btn--dark{background:var(--ink);color:#f3f0e6}
 .btn--line{background:transparent;border:1px solid #8c8e80}
 .wrap{width:min(1080px,84vw);margin:auto}
 .section{padding:72px 0;border-bottom:1px solid var(--line)}
-.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#7c806a;margin:0}
-.section h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
+.k{font-size:var(--vb-label-font-size);text-transform:var(--vb-label-transform);letter-spacing:var(--vb-label-letter-spacing);color:#7c806a;margin:0}
+.section h2{font:400 clamp(30px,4vw,52px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:13px 0 17px}
 .section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
 .lead{font-size:16px!important}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}
@@ -47,8 +47,8 @@ a:focus-visible,summary:focus-visible,.ribbon:focus-visible{outline:2px solid #8
 .grid{display:grid;gap:15px;margin-top:28px}
 .grid--3{grid-template-columns:repeat(3,1fr)}
 .grid--4{grid-template-columns:repeat(4,1fr)}
-.card{background:var(--stone);padding:22px;display:flex;flex-direction:column}
-.card h3{font:400 23px/1.15 Georgia,'Times New Roman',serif;margin:0 0 10px}
+.card{background:var(--vb-card-background);padding:var(--vb-card-padding-roomy);display:flex;flex-direction:column}
+.card h3{font:400 23px/1.15 var(--vb-font-display);margin:0 0 10px}
 .card p{font-size:13px!important;line-height:1.7;margin:0 0 12px}
 .card p:last-child{margin-top:auto;margin-bottom:0}
 .card a{font-size:11px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid #8c8e80;padding-bottom:5px}
@@ -64,18 +64,18 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
 .hint{font-size:13px!important}
 .dark{background:var(--ink);color:#f3f0e6;padding:72px 0}
 .dark .k{color:var(--olive)}
-.dark h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 0}
+.dark h2{font:400 clamp(30px,4vw,52px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:13px 0 0}
 .steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
 .steps li{border-top:1px solid #f3f0e6;padding-top:16px}
 .steps .n{font-size:11px;letter-spacing:.14em;color:var(--olive)}
-.steps h3{font:400 22px Georgia,'Times New Roman',serif;margin:10px 0}
+.steps h3{font:400 22px var(--vb-font-display);margin:10px 0}
 .steps p{font-size:13px;line-height:1.7;color:#cfcec4;margin:0}
 .faq details{border-bottom:1px solid var(--line);padding:16px 0}
 .faq summary{cursor:pointer;font-size:16px}
 .faq details p{margin:12px 0 0}
 .cta{background:var(--sand);padding:70px 0}
 .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
-.cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0 0 14px}
+.cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:0 0 14px}
 .cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:500px;margin:0}
 .btns{display:flex;flex-wrap:wrap;gap:12px 16px}
 .foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
@@ -95,6 +95,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
 @media(max-width:560px){.grid--4,.steps{grid-template-columns:1fr}.ribbon figure{flex-basis:88%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/css/design-tokens.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
 <link rel="stylesheet" href="/assets/css/site-header.css">
 </head>
