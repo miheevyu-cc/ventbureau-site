@@ -1,6 +1,8 @@
 // Cookie consent and legacy contact form helpers for VENTBUREAU.
 (function(){
   'use strict';
+  // Mark enhancement only when this script actually runs; default markup/CSS remains usable without JS.
+  document.documentElement.classList.add('js');
   var banner=document.getElementById('cookie');
   var accept=document.getElementById('cookie-ok');
   var necessary=document.getElementById('cookie-min');
@@ -27,10 +29,29 @@
   var menuButton=header&&header.querySelector('.hamb');
   var menu=header&&header.querySelector('.nav');
   if(menuButton&&menu){
+    function setMenuOpen(open,restoreFocus){
+      menu.classList.toggle('open',open);
+      menuButton.setAttribute('aria-expanded',String(open));
+      if(!open&&restoreFocus)menuButton.focus();
+    }
     menuButton.addEventListener('click',function(){
-      var isOpen=menu.classList.toggle('open');
-      menuButton.setAttribute('aria-expanded',String(isOpen));
+      setMenuOpen(menuButton.getAttribute('aria-expanded')!=='true',false);
     });
-    menu.querySelectorAll('a').forEach(function(link){link.addEventListener('click',function(){menu.classList.remove('open');menuButton.setAttribute('aria-expanded','false');});});
+    menu.querySelectorAll('a').forEach(function(link){
+      link.addEventListener('click',function(){setMenuOpen(false,false);});
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'&&menuButton.getAttribute('aria-expanded')==='true'){
+        setMenuOpen(false,true);
+      }
+    });
+    document.addEventListener('click',function(e){
+      if(menuButton.getAttribute('aria-expanded')==='true'&&!header.contains(e.target)){
+        setMenuOpen(false,false);
+      }
+    });
+    window.addEventListener('resize',function(){
+      if(window.innerWidth>980)setMenuOpen(false,false);
+    });
   }
   })();
