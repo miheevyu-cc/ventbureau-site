@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Инженер для дизайн-проекта — Вентбюро, Калининград</title>
+<meta name="description" content="Проверяем технические зоны, даём несколько реализуемых вариантов и берём на себя монтаж. Понятный формат для дизайнеров и ГИПов.">
+<link rel="canonical" href="https://ventbureau.ru/dizaineram/">
+<style>
+:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
+.skip:focus{left:12px;top:12px}
+a:focus-visible,.ribbon:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+.head{min-height:72px;background:var(--ink);color:#f3f0e6;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 7vw}
+.head a{text-decoration:none}
+.brand{font-size:15px;letter-spacing:.14em;font-weight:600}
+.brand small{display:block;font-size:8px;font-weight:400;letter-spacing:.18em;color:#b8bb9c;margin-top:4px;text-transform:uppercase}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{display:inline-block;padding:6px 0;color:#e2e0d6}
+.nav a:hover{color:#caccad}
+.nav a[aria-current="page"]{color:#fff;border-bottom:1px solid #b8bb9c}
+.head-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.phone{color:#e2e0d6;letter-spacing:.06em}
+.navcta{border:1px solid #ffffff77;padding:12px 16px}
+.hero{background:var(--ink);color:#f3f0e6;padding:60px 9vw 76px}
+.crumbs{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
+.crumbs a{text-decoration:none;border-bottom:1px solid #6f7262}
+.eyebrow{display:block;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#d1d4b5}
+.hero h1{font:400 clamp(42px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:16px 0 20px;max-width:16ch}
+.hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:640px;margin:0}
+.hero-note{margin-top:24px;max-width:680px;padding:24px 26px;border:1px solid #4a4d44;background:#272a24}
+.hero-note p+p{margin-top:12px}
+.hero-note strong{color:#f3f0e6;font-weight:600}
+.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn--dark{background:var(--ink);color:#f3f0e6}
+.wrap{width:min(1080px,84vw);margin:auto}
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#7c806a;margin:0}
+.section h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
+.section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}
+.bullets{margin:0;padding-left:20px;color:#3d4038;font-size:17px;line-height:1.7}
+.bullets li+li{margin-top:10px}
+figure{margin:0}
+.photo img,.ribbon img{width:100%;height:auto;display:block;border-radius:4px;background:#fff}
+.ribbon img{aspect-ratio:882 / 553;object-fit:cover;object-position:center bottom}
+.photo{padding-top:48px}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
+.ribbon{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:28px}
+.ribbon figure{flex:0 0 min(82%,620px);scroll-snap-align:start}
+.hint{font-size:13px!important}
+.dark{background:var(--ink);color:#f3f0e6;padding:72px 0}
+.dark .k{color:var(--olive)}
+.dark h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 0}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.steps li{border-top:1px solid #f3f0e6;padding-top:16px}
+.steps .n{font-size:11px;letter-spacing:.14em;color:var(--olive)}
+.steps h3{font:400 22px Georgia,'Times New Roman',serif;margin:10px 0}
+.steps p{font-size:13px;line-height:1.7;color:#cfcec4;margin:0}
+.callout{background:var(--stone);padding:30px 32px}
+.callout h3{font:400 26px/1.15 Georgia,'Times New Roman',serif;margin:0 0 12px}
+.contacts{display:flex;flex-wrap:wrap;gap:12px 22px;font-size:14px!important;margin-top:18px!important}
+.contacts a{border-bottom:1px solid #8c8e80;text-decoration:none;padding-bottom:4px;color:var(--ink)}
+.foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
+.foot a{text-decoration:none}
+@media(max-width:1024px){.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+.head{padding:14px 6vw}
+.hero{padding:44px 7vw 56px}
+.hero-note{padding:20px}
+.wrap{width:86vw}
+.section,.dark{padding:56px 0}
+.split{grid-template-columns:1fr;gap:24px}
+.callout{padding:24px 22px}
+.bullets{font-size:16px}
+}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.ribbon figure{flex-basis:88%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/">Решения</a>
+    <a href="/proektirovanie/">Проектирование</a>
+    <a href="/dizaineram/" aria-current="page">Дизайнерам</a>
+    <a href="/o-buro/">О бюро</a>
+    <a href="/kontakty/">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero">
+  <nav class="crumbs" aria-label="Навигационная цепочка"><a href="/">Главная</a> / <span aria-current="page">Дизайнерам</span></nav>
+  <span class="eyebrow">Для дизайнеров и ГИПов</span>
+  <h1>Инженер, который подключается вовремя</h1>
+  <p>Идея интерьера остаётся цельной, когда инженер подключается вовремя. Проверяем технические зоны, даём несколько реализуемых вариантов, фиксируем изменения и берём на себя монтажный контур.</p>
+  <div class="hero-note">
+    <p><strong>Бесплатный предпроектный разбор планировки за 24 часа для дизайнеров и архитекторов.</strong></p>
+    <p>Пришлите PDF-план вашего текущего объекта. Мы вернём схему с отмеченными узкими местами: где не пройдут трассы, на сколько сантиметров опустится потолок, какие применить воздухораспределители. Дадим несколько вариантов бюджета для вашего заказчика и прозрачные агентские условия по комплектации.</p>
+  </div>
+  <a class="btn" href="#zayavka">Формат работы для дизайнеров</a>
+</section>
+
+<div class="wrap">
+<figure class="photo"><img src="/assets/designers/gen-dizaineram.jpg" alt="Дизайнер и инженер обсуждают планировку и 3D-модель помещения" width="1536" height="1024" loading="lazy"></figure>
+
+<section class="section">
+  <p class="k">Из работы</p>
+  <h2>Как проект выглядит на объекте</h2>
+  <div class="ribbon" role="region" aria-label="Лента фрагментов работ, прокручивается по горизонтали" tabindex="0">
+    <figure><img src="/assets/designers/proj-vent-1.jpg" alt="3D-модель воздуховодов и план этажа" width="882" height="553" loading="lazy"><figcaption>3D-модель воздуховодов и план этажа с осями</figcaption></figure>
+    <figure><img src="/assets/designers/proj-vent-2.jpg" alt="Трассы на плане помещений" width="877" height="472" loading="lazy"><figcaption>Трассы и воздухораспределение на плане помещений</figcaption></figure>
+    <figure><img src="/assets/designers/proj-montazh-1.jpg" alt="Монтаж воздуховодов до отделки" width="1200" height="900" loading="lazy"><figcaption>Монтаж воздуховодов в черновой отделке</figcaption></figure>
+    <figure><img src="/assets/designers/proj-montazh-2.jpg" alt="Распределители и трассы до отделки" width="1200" height="669" loading="lazy"><figcaption>Воздухораспределители и трассы до чистовой отделки</figcaption></figure>
+    <figure><img src="/assets/designers/proj-avtomatika-regin.jpg" alt="Экран программы контроллера REGIN с параметрами вентсистемы" width="1054" height="683" loading="lazy"><figcaption>Автоматика: экран программы контроллера REGIN, режимы и параметры вентсистемы</figcaption></figure>
+  </div>
+  <p class="hint">Листайте ленту. Фрагменты реальных работ и чертежей бюро.</p>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Что получает дизайнер</p>
+    <h2>Проект без переделок на объекте</h2>
+    <p>Это не ещё один подрядчик - это понятный способ выполнить проект. Инженер работает внутри вашей концепции, а не поверх неё.</p>
+  </div>
+  <ul class="bullets">
+    <li>Проверку технических зон до утверждения мебели, потолков и света</li>
+    <li>Несколько реализуемых вариантов с плюсами и ограничениями каждого</li>
+    <li>Фиксацию изменений в одном документе</li>
+    <li>Монтажный контур на себе: один ответственный от схемы до запуска</li>
+  </ul>
+</section>
+</div>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="k">Порядок работы</p>
+    <h2>Четыре шага с дизайнером</h2>
+    <ol class="steps">
+      <li><span class="n">01</span><h3>Получаем планировку</h3><p>План, дизайн-проект или эскиз, этап ремонта и сроки.</p></li>
+      <li><span class="n">02</span><h3>Проверяем исходные данные и условия</h3><p>Высоты, технические зоны, места блоков, доступы к сервису.</p></li>
+      <li><span class="n">03</span><h3>Предлагаем варианты</h3><p>Несколько реализуемых вариантов и смета по разделам.</p></li>
+      <li><span class="n">04</span><h3>Согласуем и монтируем</h3><p>Фиксируем изменения и передаём проект в монтаж.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="section split" id="zayavka">
+  <div>
+    <p class="k">Обсудить формат</p>
+    <h2>Расскажите о проекте</h2>
+    <p>Достаточно планировки или эскиза и задачи в двух предложениях. Ответим в рабочее время, обычно в течение дня.</p>
+  </div>
+  <div class="callout">
+    <h3>Заявка на основном сайте</h3>
+    <p>Форма заявки работает на действующем сайте Вентбюро.</p>
+    <a class="btn btn--dark" href="/kontakty/#zayavka">Перейти к заявке ↗</a>
+    <p class="contacts"><a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a><a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a></p>
+  </div>
+</section>
+</div>
+</main>
+<footer class="foot">
+  <span>VENTBUREAU · © 2026 Вентбюро</span>
+  <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
+  <a href="/privacy.html">Политика обработки персональных данных ↗</a>
+</footer>
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

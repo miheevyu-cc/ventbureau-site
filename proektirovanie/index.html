@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Проектирование вентиляции и кондиционирования — Вентбюро</title>
+<meta name="description" content="ОВКВ и ВК-проекты для квартир, домов и коммерческих объектов. Расчёт воздухообмена, трассы, доступы, спецификация. Срок 7-14 дней.">
+<link rel="canonical" href="https://ventbureau.ru/proektirovanie/">
+<style>
+:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
+.skip:focus{left:12px;top:12px}
+a:focus-visible,summary:focus-visible,.ribbon:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+.head{min-height:72px;background:var(--ink);color:#f3f0e6;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 7vw}
+.head a{text-decoration:none}
+.brand{font-size:15px;letter-spacing:.14em;font-weight:600}
+.brand small{display:block;font-size:8px;font-weight:400;letter-spacing:.18em;color:#b8bb9c;margin-top:4px;text-transform:uppercase}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{display:inline-block;padding:6px 0;color:#e2e0d6}
+.nav a:hover{color:#caccad}
+.nav a[aria-current="page"]{color:#fff;border-bottom:1px solid #b8bb9c}
+.head-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.phone{color:#e2e0d6;letter-spacing:.06em}
+.navcta{border:1px solid #ffffff77;padding:12px 16px}
+.hero{background:var(--ink);color:#f3f0e6;padding:60px 9vw 76px}
+.crumbs{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
+.crumbs a{text-decoration:none;border-bottom:1px solid #6f7262}
+.eyebrow{display:block;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#d1d4b5}
+.hero h1{font:400 clamp(42px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:16px 0 20px;max-width:16ch}
+.hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:640px;margin:0}
+.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn--dark{background:var(--ink);color:#f3f0e6}
+.btn--line{background:transparent;border:1px solid #8c8e80}
+.wrap{width:min(1080px,84vw);margin:auto}
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#7c806a;margin:0}
+.section h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
+.section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
+.lead{font-size:16px!important}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}
+.bullets{margin:0;padding-left:20px;color:#3d4038;font-size:17px;line-height:1.7}
+.bullets li+li{margin-top:10px}
+.grid{display:grid;gap:15px;margin-top:28px}
+.grid--3{grid-template-columns:repeat(3,1fr)}
+.grid--4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--stone);padding:22px;display:flex;flex-direction:column}
+.card h3{font:400 23px/1.15 Georgia,'Times New Roman',serif;margin:0 0 10px}
+.card p{font-size:13px!important;line-height:1.7;margin:0 0 12px}
+.card p:last-child{margin-top:auto;margin-bottom:0}
+.card a{font-size:11px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid #8c8e80;padding-bottom:5px}
+.more{margin-top:24px!important}
+.more a{text-decoration:none;border-bottom:1px solid #8c8e80;padding-bottom:4px;color:var(--ink)}
+figure{margin:0}
+.photo{margin-top:24px}
+.photo img,.ribbon img{width:100%;height:auto;display:block;border-radius:4px;background:#fff}
+.ribbon img{aspect-ratio:1200 / 526;object-fit:cover;object-position:center bottom}
+figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
+.ribbon{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px;margin-top:28px}
+.ribbon figure{flex:0 0 min(82%,620px);scroll-snap-align:start}
+.hint{font-size:13px!important}
+.dark{background:var(--ink);color:#f3f0e6;padding:72px 0}
+.dark .k{color:var(--olive)}
+.dark h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 0}
+.steps{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.steps li{border-top:1px solid #f3f0e6;padding-top:16px}
+.steps .n{font-size:11px;letter-spacing:.14em;color:var(--olive)}
+.steps h3{font:400 22px Georgia,'Times New Roman',serif;margin:10px 0}
+.steps p{font-size:13px;line-height:1.7;color:#cfcec4;margin:0}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-size:16px}
+.faq details p{margin:12px 0 0}
+.cta{background:var(--sand);padding:70px 0}
+.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0 0 14px}
+.cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:500px;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px 16px}
+.foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
+.foot a{text-decoration:none}
+@media(max-width:1024px){.grid--4{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){
+.head{padding:14px 6vw}
+.hero{padding:44px 7vw 56px}
+.wrap{width:86vw}
+.section,.dark{padding:56px 0}
+.split{grid-template-columns:1fr;gap:24px}
+.grid--3{grid-template-columns:1fr}
+.cta-inner{display:block}
+.cta .btns{margin-top:22px}
+.bullets{font-size:16px}
+}
+@media(max-width:560px){.grid--4,.steps{grid-template-columns:1fr}.ribbon figure{flex-basis:88%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/">Решения</a>
+    <a href="/proektirovanie/" aria-current="page">Проектирование</a>
+    <a href="/dizaineram/">Дизайнерам</a>
+    <a href="/o-buro/">О бюро</a>
+    <a href="/kontakty/">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero">
+  <nav class="crumbs" aria-label="Навигационная цепочка"><a href="/">Главная</a> / <span aria-current="page">Проектирование</span></nav>
+  <span class="eyebrow">ОВКВ и ВК-проекты</span>
+  <h1>Проект, по которому можно строить</h1>
+  <p>Проектирование отопления, вентиляции и кондиционирования воздуха (ОВКВ) и ВК (водоснабжение и канализация)-проекта для квартир, домов и коммерческих объектов. Расчёт воздухообмена, трассы, доступы и спецификация.</p>
+  <a class="btn" href="/kontakty/#zayavka">Пришлите планировку ↗</a>
+</section>
+
+<div class="wrap">
+
+<section class="section" aria-label="Ключевые условия">
+  <div class="grid grid--3" style="margin-top:0">
+    <div class="card"><h3>7-14 дней</h3><p>Типовой проект вентиляции и кондиционирования для квартиры - после согласования исходных данных. Срок фиксируем до начала работы.</p></div>
+    <div class="card"><h3>Несколько реализуемых вариантов</h3><p>С разницей по шуму, трассам, обслуживанию и стоимости — отличия видны до выбора.</p></div>
+    <div class="card"><h3>Смета по разделам</h3><p>Оборудование, монтаж и материалы показаны отдельно - без одной непонятной цифры.</p></div>
+  </div>
+</section>
+
+<section class="section split">
+  <div>
+    <p class="k">Состав проекта</p>
+    <h2>Что входит в проект</h2>
+    <p>Проект готовится как документ для монтажа: по нему можно закупать оборудование и выполнять работы без догадок на площадке.</p>
+    <figure class="photo"><img src="/assets/projects/plan-tablet.jpg" alt="Планировка и расчёт на планшете" width="957" height="848" loading="lazy"></figure>
+  </div>
+  <ul class="bullets">
+    <li>Расчёт воздухообмена по помещениям</li>
+    <li>Трассы приточных и вытяжных каналов, место внешнего блока</li>
+    <li>Доступы для сервиса и замены фильтров</li>
+    <li>Спецификация оборудования и материалов</li>
+    <li>Согласование с дизайн-проектом и планировкой</li>
+    <li>ВК - водоснабжение и канализация</li>
+  </ul>
+</section>
+
+<section class="section" id="kalkulyatory">
+  <p class="k">Калькуляторы</p>
+  <h2>Предварительные расчёты онлайн</h2>
+  <p class="lead">Инженерные расчёты для первичной оценки. Проверяем исходные данные и условия перед проектом. Результаты ориентировочные.</p>
+  <div class="grid grid--4">
+    <div class="card"><h3>Баланс воздухообмена</h3><p>Расчёт воздухообмена по помещениям квартиры или одноквартирного дома.</p><p><a href="https://calc.ventbureau.ru/air_balance.html">Открыть расчёт →</a></p></div>
+    <div class="card"><h3>Испарение влаги в бассейне</h3><p>Зеркало воды, климат наружного воздуха и предварительный влагобаланс.</p><p><a href="https://calc.ventbureau.ru/pool.html">Открыть расчёт →</a></p></div>
+    <div class="card"><h3>Скорость в воздуховоде</h3><p>Расход, скорость и потери давления на прямом участке.</p><p><a href="https://calc.ventbureau.ru/duct.html">Открыть расчёт →</a></p></div>
+    <div class="card"><h3>Теплоизоляция воздуховода</h3><p>Толщина, при которой на наружной поверхности не выпадает конденсат.</p><p><a href="https://calc.ventbureau.ru/insulation.html">Открыть расчёт →</a></p></div>
+    <div class="card"><h3>Диаграмма влажного воздуха</h3><p>Изменение состояния воздуха при нагреве и охлаждении.</p><p><a href="https://calc.ventbureau.ru/id-diagramm.html">Открыть расчёт →</a></p></div>
+    <div class="card"><h3>Приточный воздух и помещение</h3><p>Нагрев, смешение и состояние воздуха в помещении.</p><p><a href="https://calc.ventbureau.ru/ventilation.html">Открыть расчёт →</a></p></div>
+    <div class="card"><h3>Рабочее давление кондиционера</h3><p>Графики производителей и справочные диапазоны для сервисного сравнения.</p><p><a href="https://calc.ventbureau.ru/service_pressure.html">Открыть расчёт →</a></p></div>
+  </div>
+  <p class="more"><a href="https://calc.ventbureau.ru/">Все калькуляторы →</a></p>
+</section>
+
+<section class="section">
+  <p class="k">Из проектов</p>
+  <h2>Чертежи и модели, по которым идёт монтаж</h2>
+  <div class="ribbon" role="region" aria-label="Лента чертежей и моделей, прокручивается по горизонтали" tabindex="0">
+    <figure><img src="/assets/projects/proj-3d-mep.jpg" alt="3D-модель инженерных систем" width="1200" height="526" loading="lazy"><figcaption>3D-модель инженерных систем: воздуховоды, трубы и оборудование в одной модели</figcaption></figure>
+    <figure><img src="/assets/projects/proj-chertezh-plan.jpg" alt="Лист проекта в AutoCAD" width="1200" height="619" loading="lazy"><figcaption>Лист проекта в AutoCAD: кондиционирование в квартире с применением фанкойлов</figcaption></figure>
+    <figure><img src="/assets/projects/proj-chertezh-razrez.jpg" alt="Разрез здания с трассами" width="1200" height="620" loading="lazy"><figcaption>Разрез здания: трассы и оборудование на отметках</figcaption></figure>
+  </div>
+  <p class="hint">Листайте ленту. Фрагменты реальных работ и чертежей бюро.</p>
+</section>
+
+</div>
+
+<section class="dark">
+  <div class="wrap">
+    <p class="k">Порядок</p>
+    <h2>От исходных данных до передачи в монтаж</h2>
+    <ol class="steps">
+      <li><span class="n">01</span><h3>Исходные</h3><p>Планировка или дизайн-проект, этап ремонта и задача в двух предложениях. Фиксируем ограничения.</p></li>
+      <li><span class="n">02</span><h3>Схемы</h3><p>Трассы, доступы и место блоков. Согласуем с дизайнером до утверждения мебели и потолков.</p></li>
+      <li><span class="n">03</span><h3>Спецификация</h3><p>Оборудование, материалы и смета по разделам. Срок фиксируем до начала работ.</p></li>
+      <li><span class="n">04</span><h3>Передача</h3><p>Проекта в монтаж, объяснение логики и ответы на вопросы по реализации.</p></li>
+    </ol>
+  </div>
+</section>
+
+<div class="wrap">
+<section class="section split">
+  <div>
+    <p class="k">Частые вопросы</p>
+    <h2>Про проект</h2>
+  </div>
+  <div class="faq">
+    <details><summary>Сколько занимает проект?</summary><p>Типовой проект вентиляции и кондиционирования для квартиры - 7-14 дней после согласования исходных данных. Срок фиксируем до начала работы.</p></details>
+    <details><summary>Что нужно для первого расчёта?</summary><p>Планировка или дизайн-проект, этап ремонта и задача в двух предложениях. Если проекта ещё нет - предложим решения под вашу планировку.</p></details>
+    <details><summary>Чем проект отличается от подбора оборудования?</summary><p>Подбор отвечает на вопрос «что поставить». Проект - «как это поставить, где пройдут трассы и как это будет обслуживаться».</p></details>
+  </div>
+</section>
+</div>
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Пришлите планировку</h2>
+      <p>Вернёмся не с каталогом, а с логикой решения.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn--dark" href="/kontakty/#zayavka">Пришлите планировку ↗</a>
+      <a class="btn btn--line" href="/solutions/">Все решения</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <span>VENTBUREAU · © 2026 Вентбюро</span>
+  <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
+  <a href="/privacy.html">Политика обработки персональных данных ↗</a>
+</footer>
+
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

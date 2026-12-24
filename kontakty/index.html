@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты — Вентбюро, Калининград</title>
+<meta name="description" content="Пришлите планировку - вернёмся с логикой решения. Телефон, почта, ВКонтакте. Бюро в Калининграде, работаем по всей России.">
+<link rel="canonical" href="https://ventbureau.ru/kontakty/">
+<style>
+:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+a{color:inherit}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
+.skip:focus{left:12px;top:12px}
+a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+.head{min-height:72px;background:var(--ink);color:#f3f0e6;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 7vw}
+.head a{text-decoration:none}
+.brand{font-size:15px;letter-spacing:.14em;font-weight:600}
+.brand small{display:block;font-size:8px;font-weight:400;letter-spacing:.18em;color:#b8bb9c;margin-top:4px;text-transform:uppercase}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{display:inline-block;padding:6px 0;color:#e2e0d6}
+.nav a:hover{color:#caccad}
+.nav a[aria-current="page"]{color:#fff;border-bottom:1px solid #b8bb9c}
+.head-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.phone{color:#e2e0d6;letter-spacing:.06em}
+.navcta{border:1px solid #ffffff77;padding:12px 16px}
+.hero{background:var(--ink);color:#f3f0e6;padding:60px 9vw 76px}
+.crumbs{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
+.crumbs a{text-decoration:none;border-bottom:1px solid #6f7262}
+.eyebrow{display:block;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#d1d4b5}
+.hero h1{font:400 clamp(42px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:16px 0 20px;max-width:18ch}
+.hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:640px;margin:0}
+.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:22px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn--dark{background:var(--ink);color:#f3f0e6}
+.btn--line{background:transparent;border:1px solid #8c8e80}
+.wrap{width:min(1080px,84vw);margin:auto}
+.section{padding:72px 0;border-bottom:1px solid var(--line)}
+.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#7c806a;margin:0}
+.section h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
+.section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
+.small{font-size:13px!important}
+.map{margin-top:18px;border-radius:4px;overflow:hidden;background:var(--stone)}
+.map iframe{display:block;width:100%;height:380px;border:0}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:7%;align-items:start}
+.bullets{margin:20px 0 0;padding-left:20px;color:#3d4038;font-size:17px;line-height:1.7}
+.bullets li+li{margin-top:10px}
+.bullets a{border-bottom:1px solid #8c8e80;text-decoration:none}
+.steps{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:14px}
+.steps li{border-top:1px solid var(--line);padding-top:12px}
+.steps .n{font-size:11px;letter-spacing:.14em;color:#7c806a}
+.steps p{font-size:14px!important;margin:6px 0 0}
+.order{margin-top:40px}
+.callout{background:var(--stone);padding:30px 32px}
+.callout h2{font-size:clamp(24px,3vw,30px)!important;margin:6px 0 12px!important}
+.cta{background:var(--sand);padding:70px 0}
+.cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
+.cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0 0 14px}
+.cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:540px;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:12px 16px}
+.foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
+.foot a{text-decoration:none}
+@media(max-width:760px){
+.head{padding:14px 6vw}
+.hero{padding:44px 7vw 56px}
+.wrap{width:86vw}
+.section{padding:56px 0}
+.split{grid-template-columns:1fr;gap:28px}
+.map iframe{height:300px}
+.bullets{font-size:16px}
+.callout{padding:24px 22px}
+.cta-inner{display:block}
+.cta .btns{margin-top:22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.vb-request-form{display:grid;gap:18px;margin-top:18px}.vb-request-form label{display:grid;gap:7px;color:var(--ink);font-size:13px;line-height:1.5}.vb-request-form input[type=text],.vb-request-form input[type=file],.vb-request-form textarea{width:100%;padding:12px;border:1px solid var(--line);background:#f8f7f2;color:var(--ink);font:inherit}.vb-request-form textarea{min-height:110px;resize:vertical}.vb-request-form fieldset{border:0;padding:0;margin:0}.vb-request-form legend{font-weight:600;font-size:13px;margin-bottom:9px}.vb-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vb-choices{display:flex;flex-wrap:wrap;gap:8px}.vb-choices label{display:flex;grid-template-columns:none;align-items:center;gap:7px;background:#f8f7f2;border:1px solid var(--line);padding:9px 11px}.vb-consent{display:grid!important;grid-template-columns:20px 1fr;align-items:start;gap:10px!important;font-size:12px!important}.vb-consent input{margin-top:3px}.vb-consent a{text-decoration:underline}.vb-honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}@media(max-width:560px){.vb-form-grid{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержимому</a>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/">Решения</a>
+    <a href="/proektirovanie/">Проектирование</a>
+    <a href="/dizaineram/">Дизайнерам</a>
+    <a href="/o-buro/">О бюро</a>
+    <a href="/kontakty/" aria-current="page">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  </nav>
+</header>
+<main id="main">
+
+<section class="hero">
+  <nav class="crumbs" aria-label="Навигационная цепочка"><a href="/">Главная</a> / <span aria-current="page">Контакты</span></nav>
+  <span class="eyebrow">Знакомство</span>
+  <h1>Давайте начнём с пространства, а не с прайса</h1>
+  <p>Планировка, дизайн-проект, визуализации или простая задача в двух предложениях - достаточно, чтобы выбрать полезный следующий шаг.</p>
+</section>
+
+<div class="wrap">
+<section class="section">
+  <p class="k">Как нас найти</p>
+  <div class="map">
+    
+    <iframe src="https://yandex.ru/map-widget/v1/?text=%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD%D0%B3%D1%80%D0%B0%D0%B4%2C%20%D1%83%D0%BB.%20%D0%AE%D1%80%D0%B8%D1%8F%20%D0%93%D0%B0%D0%B3%D0%B0%D1%80%D0%B8%D0%BD%D0%B0%2C%2011&z=16" width="100%" height="380" loading="lazy" title="Карта: Калининград, ул. Юрия Гагарина, 11" allowfullscreen></iframe>
+  </div>
+  <p class="small">Калининград, ул. Ю. Гагарина, д. 11. Работаем в Калининграде и по всей России: выезд на объект согласуем после заявки.</p>
+</section>
+
+<section class="section split" id="zayavka">
+  <div>
+    <p class="k">Контакты</p>
+    <h2>Связь с командой</h2>
+    <ul class="bullets">
+      <li><a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a> - телефон и мессенджеры</li>
+      <li><a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a> - общие вопросы</li>
+      <li><a href="https://vk.com/ventbureau" rel="noopener">Сообщество ВКонтакте: ventbureau</a></li>
+      <li>236000, г. Калининград, ул. Ю. Гагарина, д. 11</li>
+      <li>Бюро в Калининграде, работаем по всей России</li>
+    </ul>
+    <div class="order">
+      <p class="k">Порядок</p>
+      <ol class="steps">
+        <li><span class="n">01 · Задача</span><p>Уточняем объект, планы, стадию, сроки и желаемый результат.</p></li>
+        <li><span class="n">02 · Формат</span><p>Определяем, нужен быстрый осмотр или инженерный бриф и проект.</p></li>
+        <li><span class="n">03 · Состав</span><p>Разделяем оборудование, работы, материалы и ограничения объекта.</p></li>
+        <li><span class="n">04 · Реализация</span><p>Согласуем маршрут работ, запуск и дальнейший сервис.</p></li>
+      </ol>
+    </div>
+  </div>
+  <div class="callout">
+    <p class="k">Заявка на расчёт</p>
+    <h2>Расскажите об объекте</h2>
+    <form class="vb-request-form" id="zayavka-form" action="/api/request.php" method="post" enctype="multipart/form-data" data-tip="">
+      <input class="vb-honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="vb-form-grid">
+        <label>Как к вам обращаться<input type="text" name="name" autocomplete="name" placeholder="Имя" required></label>
+        <label>Телефон или ссылка на ВК<input type="text" name="contact" autocomplete="tel" placeholder="+7 … или vk.com/…" required></label>
+      </div>
+      <fieldset><legend>Тип объекта</legend><div class="vb-choices">
+        <label><input type="radio" name="objekt" value="Квартира" checked> Квартира</label>
+        <label><input type="radio" name="objekt" value="Частный дом"> Частный дом</label>
+        <label><input type="radio" name="objekt" value="Коммерческий объект"> Коммерческий объект</label>
+        <label><input type="radio" name="objekt" value="Дизайнерский проект"> Дизайнерский проект</label>
+        <label><input type="radio" name="objekt" value="Проектная организация"> Проектная организация</label>
+      </div></fieldset>
+      <fieldset><legend>Что требуется</legend><div class="vb-choices">
+        <label><input type="checkbox" name="zadacha" value="Комплекс инженерных систем"> Комплекс инженерных систем</label>
+        <label><input type="checkbox" name="zadacha" value="Кондиционирование"> Кондиционирование</label>
+        <label><input type="checkbox" name="zadacha" value="Вентиляция"> Вентиляция</label>
+        <label><input type="checkbox" name="zadacha" value="Отопление / тёплый пол"> Отопление / тёплый пол</label>
+        <label><input type="checkbox" name="zadacha" value="ОВКВ-проектирование"> ОВКВ-проектирование</label>
+        <label><input type="checkbox" name="zadacha" value="Сервис"> Сервис</label>
+      </div></fieldset>
+      <label>Планировка или материалы (необязательно)<input type="file" name="plan" accept=".pdf,.jpg,.jpeg,.png,.dwg"></label>
+      <label>Комментарий<textarea name="comment" placeholder="Опишите объект и задачу в двух предложениях. Не нужно знать технические термины."></textarea></label>
+      <label class="vb-consent"><input type="checkbox" name="consent" value="1" required><span>Я даю согласие Михеевой Ольге Владимировне (ИНН 390203089521), применяющей налог на профессиональный доход, на обработку указанных мною персональных данных для ответа на обращение и подготовки предложения в порядке, предусмотренном <a href="/privacy.html">Политикой обработки персональных данных</a>. Согласие может быть отозвано письмом на info@ventbureau.ru. Трансграничная передача персональных данных не осуществляется.</span></label>
+      <button class="btn btn--dark" type="submit">Отправить запрос</button>
+      <p class="small">Ответим в рабочее время, обычно в течение дня.</p>
+    </form>
+  </div>
+</section>
+</div>
+
+<section class="cta">
+  <div class="wrap cta-inner">
+    <div>
+      <h2>Нужен ответ сейчас?</h2>
+      <p>Позвоните или напишите - ответим в рабочее время, обычно в течение дня.</p>
+    </div>
+    <div class="btns">
+      <a class="btn btn--dark" href="tel:+79114770784">Позвонить</a>
+      <a class="btn btn--line" href="#zayavka">Заполнить заявку ↗</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="foot">
+  <span>VENTBUREAU · © 2026 Вентбюро</span>
+  <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
+  <a href="/privacy.html">Политика обработки персональных данных ↗</a>
+</footer>
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
+</body>
+</html>

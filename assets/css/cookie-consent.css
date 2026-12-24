@@ -1,0 +1,8 @@
+
+.vb-cookie{position:fixed;z-index:1000;left:20px;right:20px;bottom:20px;max-width:760px;margin:0 auto;padding:13px 16px;background:rgba(32,35,30,.75);backdrop-filter:blur(7px);-webkit-backdrop-filter:blur(7px);color:#f3f0e6;border:1px solid #77796f;box-shadow:0 8px 28px #0003;display:block;font:13px/1.45 Arial,Helvetica,sans-serif}
+.vb-cookie[hidden]{display:none}.vb-cookie p{margin:0;max-width:600px}.vb-cookie a{color:#e3e4cb;text-decoration:underline}
+.vb-cookie-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:340px;margin:12px 0 0 auto}
+.vb-cookie button{width:100%;min-height:42px;padding:8px 11px;text-align:center;white-space:normal;border:1px solid #b8bb9c;background:transparent;color:#f3f0e6;font:600 12px Arial,Helvetica,sans-serif;cursor:pointer}
+.vb-cookie button:hover{background:#383b33}.vb-cookie button:focus-visible{outline:2px solid #e0e2bf;outline-offset:3px}
+@media(max-width:640px){.vb-cookie{left:10px;right:10px;bottom:10px;padding:12px}.vb-cookie-actions{margin-top:12px;margin-left:0;max-width:none}}
+@media(prefers-reduced-motion:reduce){.vb-cookie *{scroll-behavior:auto!important;transition:none!important}}

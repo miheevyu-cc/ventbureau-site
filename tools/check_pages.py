@@ -70,8 +70,21 @@ def main():
             if addr.lower() not in allowed: errors.append(f'{rel}: в тексте адрес {addr}, не разрешён на этой странице')
 
         for a, ln in p.forms:
-            if 'hidden' not in a: errors.append(f'{rel}:{ln}: видимая <form> — backend не подключён')
-            if a.get('action'): errors.append(f'{rel}:{ln}: <form action="{a["action"]}"> — backend не подключён')
+            if rel == 'kontakty/index.html':
+                if a.get('id') != 'zayavka-form': errors.append(f'{rel}:{ln}: ожидается форма id="zayavka-form"')
+                if a.get('action') != '/api/request.php': errors.append(f'{rel}:{ln}: action должен быть /api/request.php')
+                if (a.get('method') or '').lower() != 'post': errors.append(f'{rel}:{ln}: method формы должен быть post')
+                if (a.get('enctype') or '').lower() != 'multipart/form-data': errors.append(f'{rel}:{ln}: требуется multipart/form-data')
+            elif rel == 'index.html' and 'hidden' in a and not a.get('action'):
+                pass  # Скрытая форма главной — макет, не отправляет данные.
+            else:
+                errors.append(f'{rel}:{ln}: форма вне разрешённых страниц/режимов')
+        if rel == 'kontakty/index.html':
+            for required in ('name="name"', 'name="contact"', 'name="objekt"', 'name="zadacha"',
+                             'name="plan"', 'name="comment"', 'name="consent"', 'name="website"'):
+                if required not in raw: errors.append(f'{rel}: отсутствует поле {required}')
+            if not re.search(r'<input\b(?=[^>]*name=["\']consent["\'])(?=[^>]*required)[^>]*>', raw, re.I):
+                errors.append(f'{rel}: чекбокс согласия должен быть обязательным')
         for pat in FAKE:
             for m in re.finditer(pat, raw):
                 errors.append(f'{rel}:{raw.count(chr(10), 0, m.start()) + 1}: признак фиктивной отправки «{m.group(0)}»')
