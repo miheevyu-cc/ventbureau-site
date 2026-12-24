@@ -45,19 +45,21 @@ a:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
 @media(max-width:760px){.head{padding:14px 6vw}.hero{padding:40px 7vw 48px}.wrap{width:86vw}.content{padding:34px 0 58px}.operator{padding:18px 19px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header class="head">
-  <a class="brand" href="/">VENTBUREAU<small>Инженерия комфорта</small></a>
-  <nav class="nav" aria-label="Основное меню">
-    <ul>
-      <li><a href="/solutions/">Решения</a></li>
-      <li><a href="/proektirovanie/">Проектирование</a></li>
-      <li><a href="/dizaineram/">Дизайнерам</a></li>
-      <li><a href="/o-buro/">О бюро</a></li>
-      <li><a href="/kontakty/">Контакты</a></li>
-    </ul>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/">Решения</a>
+    <a href="/proektirovanie/">Проектирование</a>
+    <a href="/dizaineram/">Дизайнерам</a>
+    <a href="/o-buro/">О бюро</a>
+    <a href="/kontakty/">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   </nav>
 </header>
 <main id="main">
@@ -132,7 +134,7 @@ a:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
   <p>При инциденте, повлёкшем нарушение прав субъектов, Оператор действует в сроки и порядке, установленных законодательством, включая уведомление Роскомнадзора при наличии предусмотренных законом оснований.</p>
 
   <h2>9. Согласие при отправке формы</h2>
-  <p>Чекбокс согласия не проставлен заранее. Отправка без отметки и подтверждения в модальном окне технически невозможна. Перед отправкой показывается полный текст согласия. Согласие действует до отзыва или достижения цели; его отзыв не отменяет законность предшествующей обработки и не препятствует обработке по другим законным основаниям.</p>
+  <p>Чекбокс согласия не проставлен заранее и является обязательным для отправки формы через интерфейс сайта. Полный текст согласия отображается рядом с чекбоксом до отправки. Дополнительное модальное подтверждение не используется. Согласие действует до отзыва или достижения цели; его отзыв не отменяет законность предшествующей обработки и не препятствует обработке по другим законным основаниям.</p>
   <p>Отдельное согласие на рекламу не запрашивается. Отдельное согласие на трансграничную передачу не требуется, поскольку такая передача Оператором не осуществляется.</p>
 
   <h2>10. Изменение Политики</h2>
@@ -147,5 +149,10 @@ a:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
   <a href="mailto:hello@ventbureau.ru">hello@ventbureau.ru</a>
   <a href="/kontakty/">Контакты</a>
 </footer>
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

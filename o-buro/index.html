@@ -92,24 +92,22 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
 @media(max-width:560px){.grid--4{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header class="head">
-  <a class="brand" href="/">VENTBUREAU<small>Инженерия комфорта</small></a>
-  <nav class="nav" aria-label="Основное меню">
-    <ul>
-      <li><a href="/solutions/">Решения</a></li>
-      <li><a href="/proektirovanie/">Проектирование</a></li>
-      <li><a href="https://ventbureau.ru/dizaineram/">Дизайнерам</a></li>
-      <li><a href="/o-buro/" aria-current="page">О бюро</a></li>
-      <li><a href="https://ventbureau.ru/kontakty/">Контакты</a></li>
-    </ul>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/">Решения</a>
+    <a href="/proektirovanie/">Проектирование</a>
+    <a href="/dizaineram/">Дизайнерам</a>
+    <a href="/o-buro/" aria-current="page">О бюро</a>
+    <a href="/kontakty/">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   </nav>
-  <div class="head-actions">
-    <a class="phone" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
-    <a class="navcta" href="https://ventbureau.ru/kontakty/#zayavka">Пришлите планировку ↗</a>
-  </div>
 </header>
 <main id="main">
 
@@ -216,7 +214,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
       <li>Бюро в Калининграде, работаем по всей России</li>
       <li>Комплектация оборудованием и контрактные поставки для частных и корпоративных заказчиков осуществляются через авторизованных дистрибьюторов в Калининграде и РФ с прямой заводской гарантией.</li>
       <li>Гарантии на монтаж и оборудование прописываются в договоре.</li>
-      <li>Персональные данные: <a href="https://ventbureau.ru/privacy.html">Политика обработки</a></li>
+      <li>Персональные данные: <a href="/privacy.html">Политика обработки</a></li>
     </ul>
   </div>
 </section>
@@ -229,8 +227,8 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
       <p>Покажите план, и мы покажем, где инженерия сделает его сильнее. Для владельца, дизайнера или проектной организации первый шаг одинаков: назвать задачу и ограничения пространства.</p>
     </div>
     <div class="btns">
-      <a class="btn btn--dark" href="https://ventbureau.ru/kontakty/#zayavka">Пришлите планировку ↗</a>
-      <a class="btn btn--line" href="https://ventbureau.ru/dizaineram/">Для дизайнеров</a>
+      <a class="btn btn--dark" href="/kontakty/#zayavka">Пришлите планировку ↗</a>
+      <a class="btn btn--line" href="/dizaineram/">Для дизайнеров</a>
     </div>
   </div>
 </section>
@@ -239,8 +237,13 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
   <span>VENTBUREAU · © 2026 Вентбюро</span>
   <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
-  <a href="https://ventbureau.ru/privacy.html">Политика обработки персональных данных ↗</a>
+  <a href="/privacy.html">Политика обработки персональных данных ↗</a>
 </footer>
 
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

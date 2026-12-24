@@ -75,25 +75,25 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
 .cta .btns{margin-top:22px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+.vb-request-form{display:grid;gap:18px;margin-top:18px}.vb-request-form label{display:grid;gap:7px;color:var(--ink);font-size:13px;line-height:1.5}.vb-request-form input[type=text],.vb-request-form input[type=file],.vb-request-form textarea{width:100%;padding:12px;border:1px solid var(--line);background:#f8f7f2;color:var(--ink);font:inherit}.vb-request-form textarea{min-height:110px;resize:vertical}.vb-request-form fieldset{border:0;padding:0;margin:0}.vb-request-form legend{font-weight:600;font-size:13px;margin-bottom:9px}.vb-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vb-choices{display:flex;flex-wrap:wrap;gap:8px}.vb-choices label{display:flex;grid-template-columns:none;align-items:center;gap:7px;background:#f8f7f2;border:1px solid var(--line);padding:9px 11px}.vb-consent{display:grid!important;grid-template-columns:20px 1fr;align-items:start;gap:10px!important;font-size:12px!important}.vb-consent input{margin-top:3px}.vb-consent a{text-decoration:underline}.vb-honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}@media(max-width:560px){.vb-form-grid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header class="head">
-  <a class="brand" href="/">VENTBUREAU<small>Инженерия комфорта</small></a>
-  <nav class="nav" aria-label="Основное меню">
-    <ul>
-      <li><a href="/solutions/">Решения</a></li>
-      <li><a href="/proektirovanie/">Проектирование</a></li>
-      <li><a href="/dizaineram/">Дизайнерам</a></li>
-      <li><a href="/o-buro/">О бюро</a></li>
-      <li><a href="/kontakty/" aria-current="page">Контакты</a></li>
-    </ul>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/">Решения</a>
+    <a href="/proektirovanie/">Проектирование</a>
+    <a href="/dizaineram/">Дизайнерам</a>
+    <a href="/o-buro/">О бюро</a>
+    <a href="/kontakty/" aria-current="page">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   </nav>
-  <div class="head-actions">
-    <a class="phone" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
-    <a class="navcta" href="https://ventbureau.ru/kontakty/#zayavka">Пришлите планировку ↗</a>
-  </div>
 </header>
 <main id="main">
 
@@ -138,9 +138,33 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
   <div class="callout">
     <p class="k">Заявка на расчёт</p>
     <h2>Расскажите об объекте</h2>
-    <p>Форма заявки работает на действующем сайте Вентбюро.</p>
-    <a class="btn btn--dark" href="https://ventbureau.ru/kontakty/#zayavka">Перейти к заявке ↗</a>
-    <p class="small">Ответим в рабочее время, обычно в течение дня.</p>
+    <form class="vb-request-form" id="zayavka-form" action="/api/request.php" method="post" enctype="multipart/form-data" data-tip="">
+      <input class="vb-honeypot" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <div class="vb-form-grid">
+        <label>Как к вам обращаться<input type="text" name="name" autocomplete="name" placeholder="Имя" required></label>
+        <label>Телефон или ссылка на ВК<input type="text" name="contact" autocomplete="tel" placeholder="+7 … или vk.com/…" required></label>
+      </div>
+      <fieldset><legend>Тип объекта</legend><div class="vb-choices">
+        <label><input type="radio" name="objekt" value="Квартира" checked> Квартира</label>
+        <label><input type="radio" name="objekt" value="Частный дом"> Частный дом</label>
+        <label><input type="radio" name="objekt" value="Коммерческий объект"> Коммерческий объект</label>
+        <label><input type="radio" name="objekt" value="Дизайнерский проект"> Дизайнерский проект</label>
+        <label><input type="radio" name="objekt" value="Проектная организация"> Проектная организация</label>
+      </div></fieldset>
+      <fieldset><legend>Что требуется</legend><div class="vb-choices">
+        <label><input type="checkbox" name="zadacha" value="Комплекс инженерных систем"> Комплекс инженерных систем</label>
+        <label><input type="checkbox" name="zadacha" value="Кондиционирование"> Кондиционирование</label>
+        <label><input type="checkbox" name="zadacha" value="Вентиляция"> Вентиляция</label>
+        <label><input type="checkbox" name="zadacha" value="Отопление / тёплый пол"> Отопление / тёплый пол</label>
+        <label><input type="checkbox" name="zadacha" value="ОВКВ-проектирование"> ОВКВ-проектирование</label>
+        <label><input type="checkbox" name="zadacha" value="Сервис"> Сервис</label>
+      </div></fieldset>
+      <label>Планировка или материалы (необязательно)<input type="file" name="plan" accept=".pdf,.jpg,.jpeg,.png,.dwg"></label>
+      <label>Комментарий<textarea name="comment" placeholder="Опишите объект и задачу в двух предложениях. Не нужно знать технические термины."></textarea></label>
+      <label class="vb-consent"><input type="checkbox" name="consent" value="1" required><span>Я даю согласие Михеевой Ольге Владимировне (ИНН 390203089521), применяющей налог на профессиональный доход, на обработку указанных мною персональных данных для ответа на обращение и подготовки предложения в порядке, предусмотренном <a href="/privacy.html">Политикой обработки персональных данных</a>. Согласие может быть отозвано письмом на info@ventbureau.ru. Трансграничная передача персональных данных не осуществляется.</span></label>
+      <button class="btn btn--dark" type="submit">Отправить запрос</button>
+      <p class="small">Ответим в рабочее время, обычно в течение дня.</p>
+    </form>
   </div>
 </section>
 </div>
@@ -153,7 +177,7 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
     </div>
     <div class="btns">
       <a class="btn btn--dark" href="tel:+79114770784">Позвонить</a>
-      <a class="btn btn--line" href="https://ventbureau.ru/kontakty/#zayavka">Заполнить заявку ↗</a>
+      <a class="btn btn--line" href="#zayavka">Заполнить заявку ↗</a>
     </div>
   </div>
 </section>
@@ -162,7 +186,12 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
   <span>VENTBUREAU · © 2026 Вентбюро</span>
   <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
-  <a href="https://ventbureau.ru/privacy.html">Политика обработки персональных данных ↗</a>
+  <a href="/privacy.html">Политика обработки персональных данных ↗</a>
 </footer>
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>

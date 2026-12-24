@@ -73,13 +73,36 @@ td ul{font-size:14px!important}
 .cta-inner{display:block}
 .cta .btns{margin-top:22px}
 }
+
+/* Shared RU page header and footer */
+.head{height:auto;min-height:72px;flex-wrap:wrap;gap:10px 28px;padding:14px 7vw}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 22px;font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.nav a{display:inline-block;padding:6px 0;color:#e2e0d6;text-decoration:none}
+.nav a:hover{color:#caccad}
+.nav a[aria-current="page"]{color:#fff;border-bottom:1px solid #b8bb9c}
+.head-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;font-size:10px;letter-spacing:.1em;text-transform:uppercase}
+.head-actions .phone{color:#e2e0d6;letter-spacing:.06em;text-decoration:none}
+.head-actions .navcta{border:1px solid #ffffff77;padding:12px 16px;text-decoration:none}
+.foot{flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
+.foot a{text-decoration:none}
+@media(max-width:760px){.head{padding:14px 6vw}.head-actions{gap:8px 12px}}
 </style>
+<link rel="stylesheet" href="/assets/css/cookie-consent.css">
+<link rel="stylesheet" href="/assets/css/site-header.css">
 </head>
 <body>
 <a class="skip" href="#main">Перейти к содержимому</a>
-<header class="head">
-  <a class="brand" href="/">VENTBUREAU<small>Решения</small></a>
-  <a class="back" href="/solutions/">← Все решения</a>
+<header class="top" id="top">
+  <a class="brand" href="/">VENTBUREAU<small>ИНЖЕНЕРИЯ КОМФОРТА</small></a>
+  <button class="hamb" type="button" aria-label="Открыть меню" aria-controls="site-nav" aria-expanded="false">☰</button>
+  <nav class="nav" id="site-nav" aria-label="Основное меню">
+    <a href="/solutions/" aria-current="page">Решения</a>
+    <a href="/proektirovanie/">Проектирование</a>
+    <a href="/dizaineram/">Дизайнерам</a>
+    <a href="/o-buro/">О бюро</a>
+    <a href="/kontakty/">Контакты</a>
+    <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
+  </nav>
 </header>
 <main id="main">
 
@@ -88,7 +111,7 @@ td ul{font-size:14px!important}
     <nav class="k" aria-label="Навигационная цепочка"><a href="/solutions/">Решения</a> / <span aria-current="page">Бассейны и осушение</span></nav>
     <h1>Осушение воздуха в бассейне</h1>
     <p>Подбираем схему осушения и оборудование, исходя из площади зеркала воды, температур воды/воздуха и режима посещения.</p>
-    <a class="btn" href="https://ventbureau.ru/kontakty/#zayavka">Получить расчёт осушения ↗</a>
+    <a class="btn" href="/kontakty/#zayavka">Получить расчёт осушения ↗</a>
   </div>
   <img src="/assets/pool-dehumidification.jpg" alt="Помещение с бассейном">
 </section>
@@ -315,7 +338,7 @@ td ul{font-size:14px!important}
   <h2>Получить расчёт осушения</h2>
   <p>Укажите площадь зеркала и тип помещения. Ответим с предварительной схемой и ориентировочным подбором. Для точного расчёта понадобятся проект или данные по помещению.</p>
   <p>Заявка принимается на странице контактов действующего сайта Вентбюро; данные по бассейну также можно прислать на почту.</p>
-  <a class="btn btn--dark" href="https://ventbureau.ru/kontakty/#zayavka">Перейти к заявке ↗</a>
+  <a class="btn btn--dark" href="/kontakty/#zayavka">Перейти к заявке ↗</a>
   <p class="contacts"><a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a><a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a></p>
 </section>
 
@@ -349,7 +372,7 @@ td ul{font-size:14px!important}
       <p>Вернёмся с расчётом и несколькими реализуемыми схемами, а не с каталогом.</p>
     </div>
     <div class="btns">
-      <a class="btn btn--dark" href="https://ventbureau.ru/kontakty/#zayavka">Получить расчёт осушения ↗</a>
+      <a class="btn btn--dark" href="/kontakty/#zayavka">Получить расчёт осушения ↗</a>
       <a class="link" href="/solutions/">Все решения</a>
     </div>
   </div>
@@ -359,7 +382,12 @@ td ul{font-size:14px!important}
   <span>VENTBUREAU · © 2026 Вентбюро</span>
   <a href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   <a href="mailto:info@ventbureau.ru">info@ventbureau.ru</a>
-  <a href="https://ventbureau.ru/privacy.html">Политика обработки персональных данных ↗</a>
+  <a href="/privacy.html">Политика обработки персональных данных ↗</a>
 </footer>
+<aside class="vb-cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
+  <p>Используем необходимые cookie. Яндекс Метрика включится только после согласия. Подробнее — в <a href="/privacy.html">Политике обработки персональных данных</a>.</p>
+  <div class="vb-cookie-actions"><button type="button" id="cookie-min">Только необходимые</button><button type="button" id="cookie-ok">Принять</button></div>
+</aside>
+<script src="/assets/js/site.js" defer></script>
 </body>
 </html>
