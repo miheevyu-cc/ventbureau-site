@@ -7,14 +7,14 @@
 <meta name="description" content="Пришлите планировку - вернёмся с логикой решения. Телефон, почта, ВКонтакте. Бюро в Калининграде, работаем по всей России.">
 <link rel="canonical" href="https://ventbureau.ru/kontakty/">
 <style>
-:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+:root{--bg:var(--vb-paper);--ink:var(--vb-ink);--muted:var(--vb-muted);--olive:var(--vb-olive);--stone:var(--vb-stone);--sand:var(--vb-sand);--line:var(--vb-line)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--vb-font-ui)}
 a{color:inherit}
 .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
 .skip:focus{left:12px;top:12px}
-a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+a:focus-visible,iframe:focus-visible{outline:var(--vb-focus-width) solid var(--vb-focus-color);outline-offset:var(--vb-focus-offset)}
 .head{min-height:72px;background:var(--ink);color:#f3f0e6;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 28px;padding:14px 7vw}
 .head a{text-decoration:none}
 .brand{font-size:15px;letter-spacing:.14em;font-weight:600}
@@ -29,16 +29,16 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
 .hero{background:var(--ink);color:#f3f0e6;padding:60px 9vw 76px}
 .crumbs{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
 .crumbs a{text-decoration:none;border-bottom:1px solid #6f7262}
-.eyebrow{display:block;margin-top:26px;font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#d1d4b5}
-.hero h1{font:400 clamp(42px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:16px 0 20px;max-width:18ch}
+.eyebrow{display:block;margin-top:26px;font-size:var(--vb-label-font-size);text-transform:var(--vb-label-transform);letter-spacing:var(--vb-label-letter-spacing);color:#d1d4b5}
+.hero h1{font:400 clamp(42px,6vw,82px)/.98 var(--vb-font-display);letter-spacing:-.05em;margin:16px 0 20px;max-width:18ch}
 .hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:640px;margin:0}
-.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:22px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn{display:inline-flex;gap:var(--vb-button-gap);background:var(--vb-button-background);color:var(--vb-button-foreground);padding:var(--vb-button-padding);margin-top:22px;font-size:var(--vb-button-font-size);text-transform:uppercase;letter-spacing:var(--vb-button-letter-spacing);text-decoration:none}
 .btn--dark{background:var(--ink);color:#f3f0e6}
 .btn--line{background:transparent;border:1px solid #8c8e80}
 .wrap{width:min(1080px,84vw);margin:auto}
 .section{padding:72px 0;border-bottom:1px solid var(--line)}
-.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:#7c806a;margin:0}
-.section h2{font:400 clamp(30px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
+.k{font-size:var(--vb-label-font-size);text-transform:var(--vb-label-transform);letter-spacing:var(--vb-label-letter-spacing);color:#7c806a;margin:0}
+.section h2{font:400 clamp(30px,4vw,52px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:13px 0 17px}
 .section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
 .small{font-size:13px!important}
 .map{margin-top:18px;border-radius:4px;overflow:hidden;background:var(--stone)}
@@ -57,7 +57,7 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
 .callout h2{font-size:clamp(24px,3vw,30px)!important;margin:6px 0 12px!important}
 .cta{background:var(--sand);padding:70px 0}
 .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
-.cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0 0 14px}
+.cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:0 0 14px}
 .cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:540px;margin:0}
 .btns{display:flex;flex-wrap:wrap;gap:12px 16px}
 .foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
@@ -76,8 +76,9 @@ a:focus-visible,iframe:focus-visible{outline:2px solid #8c8f74;outline-offset:3p
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 
-.vb-request-form{display:grid;gap:18px;margin-top:18px}.vb-request-form label{display:grid;gap:7px;color:var(--ink);font-size:13px;line-height:1.5}.vb-request-form input[type=text],.vb-request-form input[type=file],.vb-request-form textarea{width:100%;padding:12px;border:1px solid var(--line);background:#f8f7f2;color:var(--ink);font:inherit}.vb-request-form textarea{min-height:110px;resize:vertical}.vb-request-form fieldset{border:0;padding:0;margin:0}.vb-request-form legend{font-weight:600;font-size:13px;margin-bottom:9px}.vb-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vb-choices{display:flex;flex-wrap:wrap;gap:8px}.vb-choices label{display:flex;grid-template-columns:none;align-items:center;gap:7px;background:#f8f7f2;border:1px solid var(--line);padding:9px 11px}.vb-consent{display:grid!important;grid-template-columns:20px 1fr;align-items:start;gap:10px!important;font-size:12px!important}.vb-consent input{margin-top:3px}.vb-consent a{text-decoration:underline}.vb-honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}@media(max-width:560px){.vb-form-grid{grid-template-columns:1fr}}
+.vb-request-form{display:grid;gap:18px;margin-top:18px}.vb-request-form label{display:grid;gap:7px;color:var(--vb-field-foreground);font-size:13px;line-height:1.5}.vb-request-form input[type=text],.vb-request-form input[type=file],.vb-request-form textarea{width:100%;padding:var(--vb-field-padding);border:1px solid var(--vb-field-border);background:var(--vb-field-background);color:var(--vb-field-foreground);font:inherit}.vb-request-form textarea{min-height:110px;resize:vertical}.vb-request-form fieldset{border:0;padding:0;margin:0}.vb-request-form legend{font-weight:600;font-size:13px;margin-bottom:9px}.vb-form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.vb-choices{display:flex;flex-wrap:wrap;gap:8px}.vb-choices label{display:flex;grid-template-columns:none;align-items:center;gap:7px;background:#f8f7f2;border:1px solid var(--line);padding:9px 11px}.vb-consent{display:grid!important;grid-template-columns:20px 1fr;align-items:start;gap:10px!important;font-size:12px!important}.vb-consent input{margin-top:3px}.vb-consent a{text-decoration:underline}.vb-honeypot{position:absolute!important;left:-9999px!important;width:1px!important;height:1px!important;opacity:0!important}@media(max-width:560px){.vb-form-grid{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="/assets/css/design-tokens.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
 <link rel="stylesheet" href="/assets/css/site-header.css">
 </head>

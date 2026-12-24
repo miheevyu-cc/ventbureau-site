@@ -1,0 +1,70 @@
+/* VENTBUREAU design tokens. Russian pages only; values preserve the existing page palettes. */
+:root {
+  /* Core palette */
+  --vb-ink: #20231e;
+  --vb-paper: #f2f0e9;
+  --vb-muted: #696c62;
+  --vb-olive: #aeb293;
+  --vb-stone: #e4e1d6;
+  --vb-sand: #dcd9ca;
+  --vb-line: #cbc9bf;
+  --vb-white: #f7f5ed;
+  --vb-warn: #f4ead2;
+  --vb-warn-line: #b68a36;
+
+  /* Existing homepage and catalog variants, retained without visual changes */
+  --vb-home-olive: #a7aa8c;
+  --vb-home-muted: #707268;
+  --vb-home-line: #c9c8bd;
+  --vb-catalog-olive: #adb194;
+  --vb-catalog-muted: #686b61;
+
+  /* Type, rhythm, shape and interaction foundations */
+  --vb-font-ui: Arial, Helvetica, sans-serif;
+  --vb-font-ui-compact: Arial, sans-serif;
+  --vb-font-display: Georgia, 'Times New Roman', serif;
+  --vb-space-1: 4px;
+  --vb-space-2: 8px;
+  --vb-space-3: 12px;
+  --vb-space-4: 16px;
+  --vb-space-6: 24px;
+  --vb-space-8: 32px;
+  --vb-radius-small: 4px;
+  --vb-radius-medium: 8px;
+  --vb-border-width: 1px;
+  --vb-focus-color: #8c8f74;
+  --vb-focus-width: 2px;
+  --vb-focus-offset: 3px;
+  --vb-focus-color-on-dark: #b8bb9c;
+  --vb-focus-offset-on-dark: 4px;
+  --vb-layer-header: 30;
+  --vb-layer-cookie: 1000;
+
+  /* Shared button component contract */
+  --vb-button-background: #dbd8c5;
+  --vb-button-foreground: #20231e;
+  --vb-button-gap: 22px;
+  --vb-button-padding: 16px 20px;
+  --vb-button-font-size: 10px;
+  --vb-button-letter-spacing: .11em;
+
+  /* Homepage button variation, retained as a named variant */
+  --vb-button-home-background: #d8d5c2;
+  --vb-button-home-gap: 24px;
+  --vb-button-home-padding: 17px 20px;
+  --vb-button-home-letter-spacing: .1em;
+
+  /* Content card and form-field components */
+  --vb-card-background: #e4e1d6;
+  --vb-card-padding: 20px;
+  --vb-card-padding-roomy: 22px;
+  --vb-field-background: #f8f7f2;
+  --vb-field-border: #cbc9bf;
+  --vb-field-padding: 12px;
+  --vb-field-foreground: #20231e;
+
+  /* Section-label / eyebrow component typography */
+  --vb-label-font-size: 10px;
+  --vb-label-letter-spacing: .2em;
+  --vb-label-transform: uppercase;
+}

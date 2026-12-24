@@ -7,31 +7,31 @@
 <meta name="description" content="Подбираем схему осушения и оборудование, исходя из площади зеркала воды, температур воды/воздуха и режима посещения. Сравнение установок с рекуперацией, тепловым насосом, канальных и настенных осушителей.">
 <link rel="canonical" href="https://ventbureau.ru/solutions/pools/">
 <style>
-:root{--bg:#f2f0e9;--ink:#20231e;--muted:#696c62;--olive:#aeb293;--stone:#e4e1d6;--sand:#dcd9ca;--line:#cbc9bf}
+:root{--bg:var(--vb-paper);--ink:var(--vb-ink);--muted:var(--vb-muted);--olive:var(--vb-olive);--stone:var(--vb-stone);--sand:var(--vb-sand);--line:var(--vb-line)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--vb-font-ui)}
 a{color:inherit}
 .skip{position:absolute;left:-9999px;top:0;background:#fff;color:var(--ink);padding:10px 14px;z-index:10}
 .skip:focus{left:12px;top:12px}
-a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:2px solid #8c8f74;outline-offset:3px}
+a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:var(--vb-focus-width) solid var(--vb-focus-color);outline-offset:var(--vb-focus-offset)}
 .head{height:72px;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:0 7vw}
 .head a{text-decoration:none}
 .brand{font-size:15px;letter-spacing:.14em;font-weight:600}
 .brand small{display:block;font-size:8px;font-weight:400;letter-spacing:.18em;color:#b8bb9c;margin-top:4px;text-transform:uppercase}
 .back{font-size:10px;text-transform:uppercase;letter-spacing:.1em;border-bottom:1px solid #777;padding-bottom:4px}
 .hero{background:var(--ink);color:#f3f0e6;padding:65px 9vw 80px;display:grid;grid-template-columns:1fr .9fr;gap:7vw;align-items:center}
-.k{font-size:10px;text-transform:uppercase;letter-spacing:.2em;color:var(--olive);margin:0}
+.k{font-size:var(--vb-label-font-size);text-transform:var(--vb-label-transform);letter-spacing:var(--vb-label-letter-spacing);color:var(--olive);margin:0}
 .k a{text-decoration:none;border-bottom:1px solid #6f7262}
-.hero h1{font:400 clamp(44px,6vw,82px)/.98 Georgia,'Times New Roman',serif;letter-spacing:-.05em;margin:20px 0}
+.hero h1{font:400 clamp(44px,6vw,82px)/.98 var(--vb-font-display);letter-spacing:-.05em;margin:20px 0}
 .hero p{color:#cfcec4;font-size:15px;line-height:1.75;max-width:580px}
 .hero img{width:100%;height:420px;object-fit:cover;border-radius:4px;display:block}
-.btn{display:inline-flex;gap:22px;background:#dbd8c5;color:var(--ink);padding:16px 20px;margin-top:15px;font-size:10px;text-transform:uppercase;letter-spacing:.11em;text-decoration:none}
+.btn{display:inline-flex;gap:var(--vb-button-gap);background:var(--vb-button-background);color:var(--vb-button-foreground);padding:var(--vb-button-padding);margin-top:15px;font-size:var(--vb-button-font-size);text-transform:uppercase;letter-spacing:var(--vb-button-letter-spacing);text-decoration:none}
 .btn--dark{background:var(--ink);color:#f3f0e6}
 .wrap{width:min(1080px,84vw);margin:auto}
 .section{padding:72px 0;border-bottom:1px solid var(--line)}
-.section h2{font:400 clamp(32px,4vw,52px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:13px 0 17px}
-.section h3{font:400 24px Georgia,'Times New Roman',serif;margin:28px 0 10px}
+.section h2{font:400 clamp(32px,4vw,52px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:13px 0 17px}
+.section h3{font:400 24px var(--vb-font-display);margin:28px 0 10px}
 .section p{font-size:15px;line-height:1.8;color:var(--muted);max-width:720px}
 .section ul{color:#56594f;font-size:15px;line-height:1.8;padding-left:18px;margin:0}
 .section li+li{margin-top:6px}
@@ -46,7 +46,7 @@ th{text-align:left;padding:12px 14px;border-bottom:2px solid var(--ink);backgrou
 td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top;font-size:14px;line-height:1.6;color:#3d4038}
 td ul{font-size:14px!important}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}
-.card{background:var(--stone);padding:20px}
+.card{background:var(--vb-card-background);padding:var(--vb-card-padding)}
 .card h3{margin:0 0 10px!important;font-size:22px!important}
 .card p{font-size:13px!important;margin:0}
 .faq details{border-bottom:1px solid var(--line);padding:16px 0}
@@ -56,7 +56,7 @@ td ul{font-size:14px!important}
 .contacts a{border-bottom:1px solid #8c8e80;text-decoration:none;padding-bottom:4px;color:var(--ink)}
 .cta{background:var(--sand);padding:70px 0}
 .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
-.cta h2{font:400 clamp(34px,4.6vw,58px)/1.05 Georgia,'Times New Roman',serif;letter-spacing:-.04em;margin:0 0 14px}
+.cta h2{font:400 clamp(34px,4.6vw,58px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:0 0 14px}
 .cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:500px;margin:0}
 .btns{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
 .link{font-size:10px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid #8c8e80;padding-bottom:6px;margin-top:15px}
@@ -87,6 +87,7 @@ td ul{font-size:14px!important}
 .foot a{text-decoration:none}
 @media(max-width:760px){.head{padding:14px 6vw}.head-actions{gap:8px 12px}}
 </style>
+<link rel="stylesheet" href="/assets/css/design-tokens.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
 <link rel="stylesheet" href="/assets/css/site-header.css">
 </head>
