@@ -48,7 +48,7 @@ td ul{font-size:14px!important}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:28px}
 .card{background:var(--vb-card-background);padding:var(--vb-card-padding)}
 .card h3{margin:0 0 10px!important;font-size:22px!important}
-.card p{font-size:13px!important;margin:0}
+.card p{font-size:15px!important;line-height:1.65;color:#5d5f55;margin:0}
 .faq details{border-bottom:1px solid var(--line);padding:16px 0}
 .faq summary{cursor:pointer;font-size:16px}
 .faq details p{margin:12px 0 0}
@@ -56,8 +56,8 @@ td ul{font-size:14px!important}
 .contacts a{border-bottom:1px solid #8c8e80;text-decoration:none;padding-bottom:4px;color:var(--ink)}
 .cta{background:var(--sand);padding:70px 0}
 .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
-.cta h2{font:400 clamp(34px,4.6vw,58px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:0 0 14px}
-.cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:500px;margin:0}
+.cta h2{font:400 clamp(30px,4vw,50px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:0 0 14px}
+.cta p{color:#5d5f55;font-size:14px;line-height:1.7;max-width:500px;margin:0}
 .btns{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px}
 .link{font-size:10px;text-transform:uppercase;letter-spacing:.1em;text-decoration:none;border-bottom:1px solid #8c8e80;padding-bottom:6px;margin-top:15px}
 .foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
@@ -86,6 +86,7 @@ td ul{font-size:14px!important}
 .foot{flex-wrap:wrap;justify-content:space-between;gap:12px 24px}
 .foot a{text-decoration:none}
 @media(max-width:760px){.head{padding:14px 6vw}.head-actions{gap:8px 12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 <link rel="stylesheet" href="/assets/css/design-tokens.css">
 <link rel="stylesheet" href="/assets/css/cookie-consent.css">
@@ -105,7 +106,7 @@ td ul{font-size:14px!important}
     <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   </nav>
 </header>
-<main id="main">
+<main tabindex="-1" id="main">
 
 <section class="hero">
   <div>
@@ -313,7 +314,7 @@ td ul{font-size:14px!important}
   <h2>Режим работы: ориентиры из инструкций</h2>
   <p>Значения зависят от типа бассейна, нагрузки и требований объекта. Ниже ориентиры, которые приводят производители в инструкциях.</p>
   <div class="cards">
-    <div class="card"><h3>Работа с посетителями</h3><p>Вода 28-30 °C, воздух 29-30 °C, относительная влажность около 60%.</p></div>
+    <div class="card"><h3>Работа с посетителями</h3><p>Вода 28–30 °C, воздух 30–32 °C, относительная влажность около 60%.</p></div>
     <div class="card"><h3>Нерабочий режим</h3><p>Вода около 10 °C, воздух 12-15 °C, влажность 60-65%. Так снижается испарение, когда бассейн не используют.</p></div>
     <div class="card"><h3>Покрытие бассейна</h3><p>Плавающее покрытие заметно снижает испарение, особенно ночью. Это простая мера, которая уменьшает нагрузку на осушение.</p></div>
   </div>

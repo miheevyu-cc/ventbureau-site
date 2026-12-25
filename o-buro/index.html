@@ -47,9 +47,9 @@ a:focus-visible{outline:var(--vb-focus-width) solid var(--vb-focus-color);outlin
 .grid--3{grid-template-columns:repeat(3,1fr)}
 .grid--4{grid-template-columns:repeat(4,1fr)}
 .card{background:var(--vb-card-background);padding:var(--vb-card-padding-roomy)}
-.card .num{display:block;font-size:11px;letter-spacing:.14em;color:#7c806a;margin-bottom:10px}
+.card .num{display:block;font-size:11px;letter-spacing:.14em;color:#5d5f55;margin-bottom:10px}
 .card h3{font:400 23px/1.15 var(--vb-font-display);margin:0 0 10px}
-.card p{font-size:13px!important;line-height:1.7;margin:0}
+.card p{font-size:13px!important;line-height:1.7;margin:0}.photo+.grid--3 .card p,.team-grid .card p,.principles-grid .card p{font-size:15px!important;line-height:1.7;color:#5d5f55}.photo+.grid--3 .card h3,.team-grid .card h3,.principles-grid .card h3{min-height:2.3em}@media(min-width:701px) and (max-width:1000px){.photo+.grid--3 .card h3,.principles-grid .card h3{min-height:3.45em}}
 figure{margin:0}
 .photo{margin-top:24px}
 .photo img{width:100%;height:auto;display:block;border-radius:4px;background:#fff}
@@ -73,7 +73,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
 .cta{background:var(--sand);padding:70px 0}
 .cta-inner{display:flex;justify-content:space-between;align-items:center;gap:40px}
 .cta h2{font:400 clamp(32px,4.6vw,58px)/1.05 var(--vb-font-display);letter-spacing:-.04em;margin:0 0 14px}
-.cta p{color:var(--muted);font-size:14px;line-height:1.7;max-width:540px;margin:0}
+.cta p{color:#5d5f55;font-size:14px;line-height:1.7;max-width:540px;margin:0}
 .btns{display:flex;flex-wrap:wrap;gap:12px 16px}
 .foot{background:var(--ink);color:#dfddd3;padding:26px 8vw;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 24px;font-size:10px;letter-spacing:.1em}
 .foot a{text-decoration:none}
@@ -110,7 +110,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
     <a class="navcta" href="tel:+79114770784">+7&nbsp;911&nbsp;477&#8209;07&#8209;84</a>
   </nav>
 </header>
-<main id="main">
+<main tabindex="-1" id="main">
 
 <section class="hero">
   <nav class="crumbs" aria-label="Навигационная цепочка"><a href="/">Главная</a> / <span aria-current="page">О бюро</span></nav>
@@ -185,11 +185,11 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
   <p class="k">Команда</p>
   <h2>Кто собирает результат</h2>
   <p class="lead">Ключевые инженерные направления ведём внутри бюро, поэтому проект, монтаж и сервис не теряются между разными подрядчиками.</p>
-  <div class="grid grid--4">
+  <div class="grid grid--4 team-grid">
     <div class="card"><span class="num">01</span><h3>Монтажные бригады</h3><p>Кондиционирование, сервис и плановая загрузка в горячий сезон.</p></div>
     <div class="card"><span class="num">02</span><h3>Отопление</h3><p>Тёплый пол, радиаторы и гидравлическая логика контуров.</p></div>
     <div class="card"><span class="num">03</span><h3>Автоматика</h3><p>Сценарии и управление, которые подстраиваются под дом.</p></div>
-    <div class="card"><span class="num">04</span><h3>ОВКВ-проектирование</h3><p>Связывает решения до монтажа: трассы, доступы, спецификация.</p></div>
+    <div class="card"><span class="num">04</span><h3>Проектирование</h3><p>Связывает решения до монтажа: трассы, доступы, спецификация.</p></div>
   </div>
 </section>
 
@@ -197,7 +197,7 @@ figcaption{font-size:13px;color:var(--muted);margin-top:8px;line-height:1.6}
   <p class="k">Как мы работаем</p>
   <h2>Стандарт качества</h2>
   <p class="lead">Опорные правила для команды, сметы, общения с партнёрами и передачи системы владельцу.</p>
-  <div class="grid grid--3">
+  <div class="grid grid--3 principles-grid">
     <div class="card"><h3>Сначала исходные</h3><p>Планировка, назначение, фасад и ожидания семьи важнее шаблонной «мощности на квадрат».</p></div>
     <div class="card"><h3>Смета по составу</h3><p>Оборудование, монтаж, материалы и условия объекта разделены и видны.</p></div>
     <div class="card"><h3>Стыки разделов</h3><p>Потолки, электрика, мебель, отделка и инженерия встречаются сначала на планах.</p></div>
